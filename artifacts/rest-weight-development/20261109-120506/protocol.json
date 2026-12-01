@@ -1,0 +1,29 @@
+{
+  "started_utc": "2026-11-09T18:05:06.902256+00:00",
+  "scope": "development-only already inspected subjects; no fresh final test",
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "training_runs": [
+    4,
+    8
+  ],
+  "evaluation_run": 12,
+  "seeds": [
+    101,
+    202
+  ],
+  "updates": 40,
+  "candidate": "double rest weight in existing class-balanced cross entropy",
+  "reference": "same CNN with original class-balanced loss",
+  "baseline": "same-data shrinkage LDA",
+  "gate_threshold": 0.5,
+  "acceptance": "rest occupancy decreases >=0.05; balanced accuracy drop <=0.02; timely movement drop <=0.05; established false events do not increase",
+  "reason": "previous real EEG rest occupancy ~38%; movement/rest control failed despite more matched recordings",
+  "channels": "64 historical average reference, causal8-30Hz; not a reduced electrode band",
+  "selection": "no selection or threshold tuning; two fixed seeds all reported"
+}

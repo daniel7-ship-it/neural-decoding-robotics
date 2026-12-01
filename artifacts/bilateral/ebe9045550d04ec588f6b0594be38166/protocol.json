@@ -1,0 +1,54 @@
+{
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "splits": {
+    "train": 6,
+    "validation": 10,
+    "evaluation": 14
+  },
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "updates": 40,
+  "lr": 0.001,
+  "architecture": "Conv channels->16 k25;ReLU;pool8;Conv16->16 k9;ReLU;global average;Linear16->3",
+  "channels8": [
+    "FC3",
+    "FCz",
+    "FC4",
+    "C3",
+    "Cz",
+    "C4",
+    "CP3",
+    "CP4"
+  ],
+  "rationale": "Fixed bilateral motor-area coverage including midline Cz; provisional, not optimized; reference and ground require additional physical contacts.",
+  "reference": "select raw montage then within-montage average",
+  "filter": "causal Butterworth4 8-30Hz160Hz",
+  "windows": "2s; train anchors ending3/3.5/4s; continuous100ms",
+  "gate_candidates": [
+    0.5,
+    0.65,
+    0.8
+  ],
+  "selection": "validation gated balanced accuracy; tie higher threshold; final40 weights",
+  "acceptance": {
+    "balanced_accuracy": 0.6,
+    "movement_recall": 0.7,
+    "timely_fraction": 0.7,
+    "rest_occupancy_max": 0.05,
+    "sustained_stop_fraction": 0.8
+  },
+  "scope": "Previously inspected development participants; no confirmatory generalization",
+  "sources": [
+    "https://physionet.org/content/eegmmidb/1.0.0/"
+  ],
+  "license": "Open Data Commons Attribution 1.0"
+}

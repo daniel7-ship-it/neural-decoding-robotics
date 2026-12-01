@@ -1,0 +1,36 @@
+{
+  "turn": {
+    "frozen": {
+      "balanced_accuracy": 0.492242262758762,
+      "timely_movement": 0.8000000000000002,
+      "rest_occupancy": 0.1495798319327731,
+      "left_or_hands_recall": 0.3231707317073171,
+      "right_or_feet_recall": 0.30313588850174217
+    },
+    "longer_training": {
+      "balanced_accuracy": 0.5136321195144724,
+      "timely_movement": 1.0,
+      "rest_occupancy": 0.5305322128851541,
+      "left_or_hands_recall": 0.5731707317073171,
+      "right_or_feet_recall": 0.4982578397212544
+    },
+    "accepted": false
+  },
+  "forward_backward": {
+    "frozen": {
+      "balanced_accuracy": 0.43926692628270825,
+      "timely_movement": 0.6666666666666666,
+      "rest_occupancy": 0.18655462184873947,
+      "left_or_hands_recall": 0.12804878048780488,
+      "right_or_feet_recall": 0.37630662020905925
+    },
+    "longer_training": {
+      "balanced_accuracy": 0.6204720912755346,
+      "timely_movement": 0.9333333333333332,
+      "rest_occupancy": 0.42633053221288514,
+      "left_or_hands_recall": 0.48170731707317077,
+      "right_or_feet_recall": 0.8060394889663183
+    },
+    "accepted": false
+  }
+}

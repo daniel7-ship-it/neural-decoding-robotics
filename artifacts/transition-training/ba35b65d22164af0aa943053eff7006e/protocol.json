@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-11-09T18:23:01.0346935+00:00",
+  "locked_utc": "2026-11-09T18:23:33.657494+00:00",
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    101,
+    202
+  ],
+  "training_runs": [
+    4,
+    8
+  ],
+  "evaluation_run": 12,
+  "scope": "development only, previously inspected subjects",
+  "window": "320past samples ending0.2/0.5/1/1.5s after instruction; target annotation at decision; no future samples",
+  "sampling": "seed712 replace half of each pure class with transition windows; exact same sample count and class labels/order",
+  "normalization": "train-only per-arm sampled window channel mean/std, identical fitting rule",
+  "updates": 40,
+  "architecture": 27987,
+  "loss": "original class-balanced cross entropy",
+  "gate": 0.5,
+  "acceptance": {
+    "gain_ba": 0.02,
+    "gain_timely": 0.05,
+    "max_rest_increase": 0.02,
+    "max_events_increase": 1.0,
+    "max_stop_drop": 0.05,
+    "max_delay_increase": 0.2,
+    "min_timely": 0.5
+  },
+  "source_hash": "6a140da503345690cf96861b045348944bb7bec4279354d13700c29059c02bf3"
+}

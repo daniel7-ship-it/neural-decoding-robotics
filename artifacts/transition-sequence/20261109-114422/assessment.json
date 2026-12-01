@@ -1,0 +1,252 @@
+[
+  {
+    "repetition": 1,
+    "pass_all": true,
+    "checks": {
+      "forward_direction": true,
+      "forward_after_resume_direction": true,
+      "backward_direction": true,
+      "left_direction": true,
+      "right_direction": true,
+      "forward_timely_command": true,
+      "backward_timely_command": true,
+      "forward_direct_direction": true,
+      "forward_direct_timely_command": true,
+      "backward_direct_direction": true,
+      "backward_direct_timely_command": true,
+      "forward_reversal_direction": true,
+      "forward_reversal_timely_command": true,
+      "left_timely_command": true,
+      "forward_switch_direction": true,
+      "forward_switch_timely_command": true,
+      "right_timely_command": true,
+      "backward_switch_direction": true,
+      "backward_switch_timely_command": true,
+      "forward_after_resume_timely_command": true,
+      "left_switch_clears_pending": true,
+      "forward_switch_switch_clears_pending": true,
+      "right_switch_clears_pending": true,
+      "backward_switch_switch_clears_pending": true,
+      "turn_attempt_latched_ignored": true,
+      "rest_after_forward_command_stop": true,
+      "rest_after_forward_physical_stop": true,
+      "rest_after_backward_command_stop": true,
+      "rest_after_backward_physical_stop": true,
+      "no_falls": true,
+      "emergency_latched_zero": true,
+      "attempt_during_emergency_ignored": true,
+      "reset_cleared_all": true,
+      "final_rest": true
+    },
+    "stops": {
+      "rest_after_forward": {
+        "command_delay_seconds": 0.42,
+        "physical_delay_seconds": 0.7000000000000001
+      },
+      "rest_after_backward": {
+        "command_delay_seconds": 0.42,
+        "physical_delay_seconds": 0.92
+      }
+    }
+  },
+  {
+    "repetition": 2,
+    "pass_all": true,
+    "checks": {
+      "forward_direction": true,
+      "forward_after_resume_direction": true,
+      "backward_direction": true,
+      "left_direction": true,
+      "right_direction": true,
+      "forward_timely_command": true,
+      "backward_timely_command": true,
+      "forward_direct_direction": true,
+      "forward_direct_timely_command": true,
+      "backward_direct_direction": true,
+      "backward_direct_timely_command": true,
+      "forward_reversal_direction": true,
+      "forward_reversal_timely_command": true,
+      "left_timely_command": true,
+      "forward_switch_direction": true,
+      "forward_switch_timely_command": true,
+      "right_timely_command": true,
+      "backward_switch_direction": true,
+      "backward_switch_timely_command": true,
+      "forward_after_resume_timely_command": true,
+      "left_switch_clears_pending": true,
+      "forward_switch_switch_clears_pending": true,
+      "right_switch_clears_pending": true,
+      "backward_switch_switch_clears_pending": true,
+      "turn_attempt_latched_ignored": true,
+      "rest_after_forward_command_stop": true,
+      "rest_after_forward_physical_stop": true,
+      "rest_after_backward_command_stop": true,
+      "rest_after_backward_physical_stop": true,
+      "no_falls": true,
+      "emergency_latched_zero": true,
+      "attempt_during_emergency_ignored": true,
+      "reset_cleared_all": true,
+      "final_rest": true
+    },
+    "stops": {
+      "rest_after_forward": {
+        "command_delay_seconds": 0.42,
+        "physical_delay_seconds": 0.7000000000000001
+      },
+      "rest_after_backward": {
+        "command_delay_seconds": 0.42,
+        "physical_delay_seconds": 0.92
+      }
+    }
+  },
+  {
+    "repetition": 3,
+    "pass_all": true,
+    "checks": {
+      "forward_direction": true,
+      "forward_after_resume_direction": true,
+      "backward_direction": true,
+      "left_direction": true,
+      "right_direction": true,
+      "forward_timely_command": true,
+      "backward_timely_command": true,
+      "forward_direct_direction": true,
+      "forward_direct_timely_command": true,
+      "backward_direct_direction": true,
+      "backward_direct_timely_command": true,
+      "forward_reversal_direction": true,
+      "forward_reversal_timely_command": true,
+      "left_timely_command": true,
+      "forward_switch_direction": true,
+      "forward_switch_timely_command": true,
+      "right_timely_command": true,
+      "backward_switch_direction": true,
+      "backward_switch_timely_command": true,
+      "forward_after_resume_timely_command": true,
+      "left_switch_clears_pending": true,
+      "forward_switch_switch_clears_pending": true,
+      "right_switch_clears_pending": true,
+      "backward_switch_switch_clears_pending": true,
+      "turn_attempt_latched_ignored": true,
+      "rest_after_forward_command_stop": true,
+      "rest_after_forward_physical_stop": true,
+      "rest_after_backward_command_stop": true,
+      "rest_after_backward_physical_stop": true,
+      "no_falls": true,
+      "emergency_latched_zero": true,
+      "attempt_during_emergency_ignored": true,
+      "reset_cleared_all": true,
+      "final_rest": true
+    },
+    "stops": {
+      "rest_after_forward": {
+        "command_delay_seconds": 0.42,
+        "physical_delay_seconds": 0.7000000000000001
+      },
+      "rest_after_backward": {
+        "command_delay_seconds": 0.32,
+        "physical_delay_seconds": 0.9
+      }
+    }
+  },
+  {
+    "repetition": 4,
+    "pass_all": true,
+    "checks": {
+      "forward_direction": true,
+      "forward_after_resume_direction": true,
+      "backward_direction": true,
+      "left_direction": true,
+      "right_direction": true,
+      "forward_timely_command": true,
+      "backward_timely_command": true,
+      "forward_direct_direction": true,
+      "forward_direct_timely_command": true,
+      "backward_direct_direction": true,
+      "backward_direct_timely_command": true,
+      "forward_reversal_direction": true,
+      "forward_reversal_timely_command": true,
+      "left_timely_command": true,
+      "forward_switch_direction": true,
+      "forward_switch_timely_command": true,
+      "right_timely_command": true,
+      "backward_switch_direction": true,
+      "backward_switch_timely_command": true,
+      "forward_after_resume_timely_command": true,
+      "left_switch_clears_pending": true,
+      "forward_switch_switch_clears_pending": true,
+      "right_switch_clears_pending": true,
+      "backward_switch_switch_clears_pending": true,
+      "turn_attempt_latched_ignored": true,
+      "rest_after_forward_command_stop": true,
+      "rest_after_forward_physical_stop": true,
+      "rest_after_backward_command_stop": true,
+      "rest_after_backward_physical_stop": true,
+      "no_falls": true,
+      "emergency_latched_zero": true,
+      "attempt_during_emergency_ignored": true,
+      "reset_cleared_all": true,
+      "final_rest": true
+    },
+    "stops": {
+      "rest_after_forward": {
+        "command_delay_seconds": 0.42,
+        "physical_delay_seconds": 0.7000000000000001
+      },
+      "rest_after_backward": {
+        "command_delay_seconds": 0.42,
+        "physical_delay_seconds": 0.92
+      }
+    }
+  },
+  {
+    "repetition": 5,
+    "pass_all": true,
+    "checks": {
+      "forward_direction": true,
+      "forward_after_resume_direction": true,
+      "backward_direction": true,
+      "left_direction": true,
+      "right_direction": true,
+      "forward_timely_command": true,
+      "backward_timely_command": true,
+      "forward_direct_direction": true,
+      "forward_direct_timely_command": true,
+      "backward_direct_direction": true,
+      "backward_direct_timely_command": true,
+      "forward_reversal_direction": true,
+      "forward_reversal_timely_command": true,
+      "left_timely_command": true,
+      "forward_switch_direction": true,
+      "forward_switch_timely_command": true,
+      "right_timely_command": true,
+      "backward_switch_direction": true,
+      "backward_switch_timely_command": true,
+      "forward_after_resume_timely_command": true,
+      "left_switch_clears_pending": true,
+      "forward_switch_switch_clears_pending": true,
+      "right_switch_clears_pending": true,
+      "backward_switch_switch_clears_pending": true,
+      "turn_attempt_latched_ignored": true,
+      "rest_after_forward_command_stop": true,
+      "rest_after_forward_physical_stop": true,
+      "rest_after_backward_command_stop": true,
+      "rest_after_backward_physical_stop": true,
+      "no_falls": true,
+      "emergency_latched_zero": true,
+      "attempt_during_emergency_ignored": true,
+      "reset_cleared_all": true,
+      "final_rest": true
+    },
+    "stops": {
+      "rest_after_forward": {
+        "command_delay_seconds": 0.42,
+        "physical_delay_seconds": 0.7000000000000001
+      },
+      "rest_after_backward": {
+        "command_delay_seconds": 0.32,
+        "physical_delay_seconds": 0.9
+      }
+    }
+  }
+]

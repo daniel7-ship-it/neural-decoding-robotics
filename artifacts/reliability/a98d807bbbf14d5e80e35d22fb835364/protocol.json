@@ -1,0 +1,34 @@
+{
+  "subject": 2,
+  "tasks": {
+    "turn": [
+      4,
+      8,
+      12
+    ],
+    "forward_backward": [
+      6,
+      10,
+      14
+    ]
+  },
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "updates": 200,
+  "batch": 96,
+  "learning_rate": 0.0002,
+  "checkpoints": [
+    50,
+    100,
+    200
+  ],
+  "initialization": "existing own CNN seed101; all layers fine-tuned; same architecture",
+  "training": "continuous causal windows, labels at decision endpoint including transitions; normalization frozen from original training recording",
+  "selection": "highest validation gated BA among checkpoints at fixed original threshold; no evaluation selection",
+  "acceptance": "evaluation gated BA >= original + .02 AND timely movement >= original AND rest occupancy <= min(.05,original+.01); both direction recalls >=.5",
+  "scope": "Previously inspected single participant development; no new-generalization claim",
+  "loss": "balanced cross entropy; supervised comparison after failed RL; no RL claim"
+}

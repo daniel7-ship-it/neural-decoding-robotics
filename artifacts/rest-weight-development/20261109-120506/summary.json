@@ -1,0 +1,224 @@
+{
+  "scope": "exploratory development only; recording-run held out, subjects previously inspected",
+  "per_subject": {
+    "2": {
+      "reference": {
+        "gated_ba": 0.5099644735943157,
+        "raw_ba": 0.5329310992689759,
+        "rest_occupancy": 0.2932773109243697,
+        "timely_movement": 0.7333333333333333,
+        "rest_events_per_minute": 12.380952380952376,
+        "sustained_stopping": 0.25
+      },
+      "rest_weighted": {
+        "gated_ba": 0.49571035731365715,
+        "raw_ba": 0.5167802486848398,
+        "rest_occupancy": 0.04705882352941175,
+        "timely_movement": 0.6333333333333333,
+        "rest_events_per_minute": 3.8095238095238084,
+        "sustained_stopping": 0.75
+      },
+      "lda": {
+        "gated_ba": 0.4041828926692628,
+        "raw_ba": 0.40378663660586184,
+        "rest_occupancy": 0.4168067226890756,
+        "timely_movement": 0.8666666666666667,
+        "rest_events_per_minute": 24.761904761904752,
+        "sustained_stopping": 0.14285714285714285
+      }
+    },
+    "3": {
+      "reference": {
+        "gated_ba": 0.4464683174349308,
+        "raw_ba": 0.4593205574912892,
+        "rest_occupancy": 0.1442622950819672,
+        "timely_movement": 0.6666666666666666,
+        "rest_events_per_minute": 7.272727272727275,
+        "sustained_stopping": 0.39285714285714285
+      },
+      "rest_weighted": {
+        "gated_ba": 0.3850121856019497,
+        "raw_ba": 0.42517850002855995,
+        "rest_occupancy": 0.048360655737704906,
+        "timely_movement": 0.4,
+        "rest_events_per_minute": 0.9090909090909093,
+        "sustained_stopping": 0.8571428571428572
+      },
+      "lda": {
+        "gated_ba": 0.41220654595304734,
+        "raw_ba": 0.41442851430856226,
+        "rest_occupancy": 0.4672131147540984,
+        "timely_movement": 0.9333333333333333,
+        "rest_events_per_minute": 23.63636363636364,
+        "sustained_stopping": 0.07142857142857142
+      }
+    },
+    "4": {
+      "reference": {
+        "gated_ba": 0.42821872651499626,
+        "raw_ba": 0.4984499897519983,
+        "rest_occupancy": 0.07226890756302518,
+        "timely_movement": 0.5,
+        "rest_events_per_minute": 3.8095238095238084,
+        "sustained_stopping": 0.7142857142857142
+      },
+      "rest_weighted": {
+        "gated_ba": 0.3333333333333333,
+        "raw_ba": 0.3336954293912687,
+        "rest_occupancy": 0.0,
+        "timely_movement": 0.0,
+        "rest_events_per_minute": 0.0,
+        "sustained_stopping": 1.0
+      },
+      "lda": {
+        "gated_ba": 0.47266857962697273,
+        "raw_ba": 0.49096297055407523,
+        "rest_occupancy": 0.2588235294117647,
+        "timely_movement": 0.9333333333333333,
+        "rest_events_per_minute": 3.8095238095238084,
+        "sustained_stopping": 0.2857142857142857
+      }
+    },
+    "5": {
+      "reference": {
+        "gated_ba": 0.3270342283254765,
+        "raw_ba": 0.3632660381225661,
+        "rest_occupancy": 0.17394957983193274,
+        "timely_movement": 0.30000000000000004,
+        "rest_events_per_minute": 5.714285714285713,
+        "sustained_stopping": 0.4642857142857143
+      },
+      "rest_weighted": {
+        "gated_ba": 0.3333333333333333,
+        "raw_ba": 0.33750085400013663,
+        "rest_occupancy": 0.0,
+        "timely_movement": 0.0,
+        "rest_events_per_minute": 0.0,
+        "sustained_stopping": 1.0
+      },
+      "lda": {
+        "gated_ba": 0.3577628612420578,
+        "raw_ba": 0.3631345221015236,
+        "rest_occupancy": 0.44369747899159656,
+        "timely_movement": 0.8,
+        "rest_events_per_minute": 24.761904761904752,
+        "sustained_stopping": 0.07142857142857142
+      }
+    },
+    "6": {
+      "reference": {
+        "gated_ba": 0.33155188904830224,
+        "raw_ba": 0.34267267882762864,
+        "rest_occupancy": 0.4134453781512605,
+        "timely_movement": 0.5333333333333333,
+        "rest_events_per_minute": 23.809523809523803,
+        "sustained_stopping": 0.10714285714285714
+      },
+      "rest_weighted": {
+        "gated_ba": 0.3372617339618774,
+        "raw_ba": 0.3236933797909408,
+        "rest_occupancy": 0.01260504201680672,
+        "timely_movement": 0.03333333333333333,
+        "rest_events_per_minute": 1.9047619047619042,
+        "sustained_stopping": 0.9285714285714286
+      },
+      "lda": {
+        "gated_ba": 0.4134932021589124,
+        "raw_ba": 0.4143420782947325,
+        "rest_occupancy": 0.2873949579831933,
+        "timely_movement": 0.8,
+        "rest_events_per_minute": 20.952380952380945,
+        "sustained_stopping": 0.14285714285714285
+      }
+    }
+  },
+  "paired": [
+    {
+      "subject": "2",
+      "delta": {
+        "gated_ba": -0.01425411628065859,
+        "raw_ba": -0.01615085058413601,
+        "rest_occupancy": -0.24621848739495794,
+        "timely_movement": -0.09999999999999998,
+        "rest_events_per_minute": -8.571428571428568,
+        "sustained_stopping": 0.5
+      },
+      "accepted": false
+    },
+    {
+      "subject": "3",
+      "delta": {
+        "gated_ba": -0.0614561318329811,
+        "raw_ba": -0.03414205746272925,
+        "rest_occupancy": -0.0959016393442623,
+        "timely_movement": -0.2666666666666666,
+        "rest_events_per_minute": -6.363636363636366,
+        "sustained_stopping": 0.46428571428571436
+      },
+      "accepted": false
+    },
+    {
+      "subject": "4",
+      "delta": {
+        "gated_ba": -0.09488539318166295,
+        "raw_ba": -0.16475456036072955,
+        "rest_occupancy": -0.07226890756302518,
+        "timely_movement": -0.5,
+        "rest_events_per_minute": -3.8095238095238084,
+        "sustained_stopping": 0.2857142857142858
+      },
+      "accepted": false
+    },
+    {
+      "subject": "5",
+      "delta": {
+        "gated_ba": 0.006299105007856798,
+        "raw_ba": -0.025765184122429452,
+        "rest_occupancy": -0.17394957983193274,
+        "timely_movement": -0.30000000000000004,
+        "rest_events_per_minute": -5.714285714285713,
+        "sustained_stopping": 0.5357142857142857
+      },
+      "accepted": false
+    },
+    {
+      "subject": "6",
+      "delta": {
+        "gated_ba": 0.005709844913575179,
+        "raw_ba": -0.018979299036687824,
+        "rest_occupancy": -0.40084033613445375,
+        "timely_movement": -0.5,
+        "rest_events_per_minute": -21.904761904761898,
+        "sustained_stopping": 0.8214285714285715
+      },
+      "accepted": false
+    }
+  ],
+  "means": {
+    "reference": {
+      "gated_ba": 0.40864752698360435,
+      "raw_ba": 0.4393280726924916,
+      "rest_occupancy": 0.21944069431051103,
+      "timely_movement": 0.5466666666666666,
+      "rest_events_per_minute": 10.597402597402596,
+      "sustained_stopping": 0.3857142857142857
+    },
+    "rest_weighted": {
+      "gated_ba": 0.3769301887088302,
+      "raw_ba": 0.38736968237914926,
+      "rest_occupancy": 0.021604904256784678,
+      "timely_movement": 0.21333333333333332,
+      "rest_events_per_minute": 1.3246753246753245,
+      "sustained_stopping": 0.9071428571428571
+    },
+    "lda": {
+      "gated_ba": 0.41206281633005054,
+      "raw_ba": 0.41733094437295115,
+      "rest_occupancy": 0.37478716076594576,
+      "timely_movement": 0.8666666666666666,
+      "rest_events_per_minute": 19.58441558441558,
+      "sustained_stopping": 0.14285714285714285
+    }
+  },
+  "complete_subjects": 5
+}

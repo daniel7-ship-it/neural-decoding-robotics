@@ -1,0 +1,68 @@
+{
+  "created_utc": "2026-11-06T16:55:27.825977+00:00",
+  "scope": "Development-only personalized contextual bandit on action-independent recorded EEG, not full closed-loop RL or robot PPO",
+  "base_experiment": "artifacts\\human-rest\\6d35dacdca3644a19105a743298c63a1",
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "training_runs": [
+    4,
+    8
+  ],
+  "evaluation_run": 12,
+  "features": "Frozen existing two-run CNN16-dimensional features; original train-only normalization; no labels/time/annotations as inference inputs",
+  "trainable_parameters": 51,
+  "total_parameters": 27987,
+  "methods": [
+    "frozen",
+    "supervised",
+    "bandit"
+  ],
+  "updates": 100,
+  "learning_rate": 0.003,
+  "optimizer": "Adam; full same continuous recording windows; gradient norm1",
+  "training_windows": "2sec lookback every100ms in runs4+8, including transitions; evaluation12 never used in fitting",
+  "reward_matrix": [
+    [
+      1.0,
+      -4.0,
+      -4.0
+    ],
+    [
+      -1.0,
+      1.0,
+      -2.0
+    ],
+    [
+      -1.0,
+      -2.0,
+      1.0
+    ]
+  ],
+  "reward_information": "Training annotation yields scalar reward for sampled action only; class-frequency importance weights and exponential mean-reward baseline use training data only. Supervised comparator receives full training labels.",
+  "algorithm": "REINFORCE contextual bandit sampled categorical actions; no future return because actions cannot change recordings; evaluation deterministic argmax plus gate, frozen weights and no reward",
+  "regularization": "Both learned heads KL coefficient.05 to frozen policy and entropy coefficient.01",
+  "constraints": "Both methods reject steps whose train mean KL>.10, raw rest recall falls more than.02, or either movement recall falls more than.10 from frozen. Adam state restored too. No held-out metrics in updates.",
+  "gate": "Fixed existing0.50 threshold,2decisions,250ms expiry for every model; no threshold sweep",
+  "primary": "Bandit minus frozen participant-mean gated balanced accuracy,3seeds within participant;10k participant bootstrap seed712; also compare matched supervised head",
+  "go": "Before fresh data: mean gain>=.05 with positive95%lowerbound; movement recalls>=.70 each,timely<=3s>=.70,rest occupancy<=.05,established newrest<=1/min,sustained stops<=1s>=.80,wrong direction fraction not increased. Always-rest fails. If failed stop without fresh downloads.",
+  "configuration_budget": "Exactly one reward matrix, one learning rate,100updates,3seeds per5development people; no reward/gate/filter/architecture sweeps",
+  "fresh_policy": "No downloads in this development runner. GO would require root-reviewed separate inventory-confirmed fresh cohort beyond35; no automatic confirmation.",
+  "limitations": "2sec lookback;4.1\u20134.2secT0 blocks, not long rest; participant/cue/artifact and correlated-window confounds. Development outcomes exploratory, not held-out confirmation.",
+  "sources": [
+    "https://github.com/pollen-robotics/microduck_rl",
+    "https://github.com/pollen-robotics/microduck_rl/blob/develop/src/mjlab_microduck/tasks/microduck_velocity_env_cfg.py",
+    "https://github.com/pollen-robotics/microduck_rl/blob/develop/src/mjlab_microduck/tasks/mdp.py",
+    "https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html"
+  ],
+  "code_reuse": "Own small PyTorch implementation of published policy-gradient equation; no upstream RL source copied, no new dependencies; existing preprocessing/model licenses retained in base experiment"
+}

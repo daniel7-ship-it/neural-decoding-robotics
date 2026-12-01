@@ -1,0 +1,677 @@
+[
+  {
+    "repetition": 1,
+    "segments": [
+      {
+        "segment": "rest",
+        "mean_tail_vx": -0.0003059030281737781,
+        "mean_tail_yaw": 0.0009342017893226404,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": 0.0,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "forward",
+        "mean_tail_vx": 0.08168885458260775,
+        "mean_tail_yaw": 0.08477506280290303,
+        "command_response_seconds": 0.2999999999999936,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "rest_after_forward",
+        "mean_tail_vx": 4.360382058621326e-05,
+        "mean_tail_yaw": -0.0024438636448042865,
+        "command_response_seconds": 0.3000000000000469,
+        "physical_stop_seconds": 0.6000000000000938,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "backward",
+        "mean_tail_vx": -0.1495428913831711,
+        "mean_tail_yaw": -0.033819822143381806,
+        "command_response_seconds": 0.20000000000003126,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "rest_after_backward",
+        "mean_tail_vx": -0.00015512891299295005,
+        "mean_tail_yaw": -0.0018402579907301664,
+        "command_response_seconds": 0.2999999999999403,
+        "physical_stop_seconds": 0.6599999999998687,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "left",
+        "mean_tail_vx": -0.006435231995613625,
+        "mean_tail_yaw": 1.405558016832265,
+        "command_response_seconds": 0.2999999999999403,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "rest_after_left",
+        "mean_tail_vx": -7.313816113310168e-06,
+        "mean_tail_yaw": -0.0007533939424132351,
+        "command_response_seconds": 0.40000000000020464,
+        "physical_stop_seconds": 0.600000000000307,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "right",
+        "mean_tail_vx": 0.004357345147679249,
+        "mean_tail_yaw": -1.3698275859188949,
+        "command_response_seconds": 0.40000000000020464,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "emergency_while_right",
+        "mean_tail_vx": -0.00034981365082785486,
+        "mean_tail_yaw": 0.0010696141036673351,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "attempt_during_emergency",
+        "mean_tail_vx": 3.1727596797281878e-06,
+        "mean_tail_yaw": -0.0008366552369235693,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "resume",
+        "mean_tail_vx": -5.250438116490841e-06,
+        "mean_tail_yaw": -0.0007663564898520582,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "forward_after_resume",
+        "mean_tail_vx": 0.08000958891585469,
+        "mean_tail_yaw": 0.1213228342033851,
+        "command_response_seconds": 0.3000000000001535,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "reset",
+        "mean_tail_vx": -0.0006512160808051703,
+        "mean_tail_yaw": 0.0013515255241514587,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "final_rest",
+        "mean_tail_vx": -0.0001688858393593288,
+        "mean_tail_yaw": 0.0009743198622505295,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      }
+    ],
+    "events": [
+      {
+        "segment": "rest",
+        "action": "turn",
+        "intention": 0,
+        "time": 0.0
+      },
+      {
+        "segment": "forward",
+        "action": "forward_backward",
+        "intention": 1,
+        "time": 2.9999999999999583
+      },
+      {
+        "segment": "rest_after_forward",
+        "action": "forward_backward",
+        "intention": 0,
+        "time": 11.00000000000032
+      },
+      {
+        "segment": "backward",
+        "action": "forward_backward",
+        "intention": 2,
+        "time": 15.000000000000945
+      },
+      {
+        "segment": "rest_after_backward",
+        "action": "forward_backward",
+        "intention": 0,
+        "time": 22.99999999999971
+      },
+      {
+        "segment": "left",
+        "action": "turn",
+        "intention": 1,
+        "time": 26.999999999998913
+      },
+      {
+        "segment": "rest_after_left",
+        "action": "turn",
+        "intention": 0,
+        "time": 32.99999999999843
+      },
+      {
+        "segment": "right",
+        "action": "turn",
+        "intention": 2,
+        "time": 37.000000000000476
+      },
+      {
+        "segment": "emergency_while_right",
+        "action": "emergency",
+        "intention": 0,
+        "time": 43.000000000003546
+      },
+      {
+        "segment": "attempt_during_emergency",
+        "action": "forward_backward",
+        "intention": 1,
+        "time": 44.00000000000406
+      },
+      {
+        "segment": "resume",
+        "action": "resume",
+        "intention": 0,
+        "time": 46.00000000000508
+      },
+      {
+        "segment": "forward_after_resume",
+        "action": "forward_backward",
+        "intention": 1,
+        "time": 47.00000000000559
+      },
+      {
+        "segment": "reset",
+        "action": "reset",
+        "intention": 0,
+        "time": 55.000000000009685,
+        "reset_state": {
+          "command_cleared": true,
+          "intent_rest": true,
+          "policy_action_norm": 0.0,
+          "window_count": 0,
+          "emergency_cleared": true
+        }
+      },
+      {
+        "segment": "final_rest",
+        "action": "turn",
+        "intention": 0,
+        "time": 1.0000000000000007
+      }
+    ],
+    "all_emergency_applied_zero": true
+  },
+  {
+    "repetition": 2,
+    "segments": [
+      {
+        "segment": "rest",
+        "mean_tail_vx": -0.0003059030281737781,
+        "mean_tail_yaw": 0.0009342017893226404,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": 0.0,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "forward",
+        "mean_tail_vx": 0.08168885458260775,
+        "mean_tail_yaw": 0.08477506280290303,
+        "command_response_seconds": 0.2999999999999936,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "rest_after_forward",
+        "mean_tail_vx": 4.360382058621326e-05,
+        "mean_tail_yaw": -0.0024438636448042865,
+        "command_response_seconds": 0.3000000000000469,
+        "physical_stop_seconds": 0.6000000000000938,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "backward",
+        "mean_tail_vx": -0.1495428913831711,
+        "mean_tail_yaw": -0.033819822143381806,
+        "command_response_seconds": 0.20000000000003126,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "rest_after_backward",
+        "mean_tail_vx": -0.00015512891299295005,
+        "mean_tail_yaw": -0.0018402579907301664,
+        "command_response_seconds": 0.2999999999999403,
+        "physical_stop_seconds": 0.6599999999998687,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "left",
+        "mean_tail_vx": -0.006435231995613625,
+        "mean_tail_yaw": 1.405558016832265,
+        "command_response_seconds": 0.2999999999999403,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "rest_after_left",
+        "mean_tail_vx": -7.313816113310168e-06,
+        "mean_tail_yaw": -0.0007533939424132351,
+        "command_response_seconds": 0.40000000000020464,
+        "physical_stop_seconds": 0.600000000000307,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "right",
+        "mean_tail_vx": 0.004357345147679249,
+        "mean_tail_yaw": -1.3698275859188949,
+        "command_response_seconds": 0.40000000000020464,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "emergency_while_right",
+        "mean_tail_vx": -0.00034981365082785486,
+        "mean_tail_yaw": 0.0010696141036673351,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "attempt_during_emergency",
+        "mean_tail_vx": 3.1727596797281878e-06,
+        "mean_tail_yaw": -0.0008366552369235693,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "resume",
+        "mean_tail_vx": -5.250438116490841e-06,
+        "mean_tail_yaw": -0.0007663564898520582,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "forward_after_resume",
+        "mean_tail_vx": 0.08000958891585469,
+        "mean_tail_yaw": 0.1213228342033851,
+        "command_response_seconds": 0.3000000000001535,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "reset",
+        "mean_tail_vx": -0.0006512160808051703,
+        "mean_tail_yaw": 0.0013515255241514587,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "final_rest",
+        "mean_tail_vx": -0.0001688858393593288,
+        "mean_tail_yaw": 0.0009743198622505295,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      }
+    ],
+    "events": [
+      {
+        "segment": "rest",
+        "action": "turn",
+        "intention": 0,
+        "time": 0.0
+      },
+      {
+        "segment": "forward",
+        "action": "forward_backward",
+        "intention": 1,
+        "time": 2.9999999999999583
+      },
+      {
+        "segment": "rest_after_forward",
+        "action": "forward_backward",
+        "intention": 0,
+        "time": 11.00000000000032
+      },
+      {
+        "segment": "backward",
+        "action": "forward_backward",
+        "intention": 2,
+        "time": 15.000000000000945
+      },
+      {
+        "segment": "rest_after_backward",
+        "action": "forward_backward",
+        "intention": 0,
+        "time": 22.99999999999971
+      },
+      {
+        "segment": "left",
+        "action": "turn",
+        "intention": 1,
+        "time": 26.999999999998913
+      },
+      {
+        "segment": "rest_after_left",
+        "action": "turn",
+        "intention": 0,
+        "time": 32.99999999999843
+      },
+      {
+        "segment": "right",
+        "action": "turn",
+        "intention": 2,
+        "time": 37.000000000000476
+      },
+      {
+        "segment": "emergency_while_right",
+        "action": "emergency",
+        "intention": 0,
+        "time": 43.000000000003546
+      },
+      {
+        "segment": "attempt_during_emergency",
+        "action": "forward_backward",
+        "intention": 1,
+        "time": 44.00000000000406
+      },
+      {
+        "segment": "resume",
+        "action": "resume",
+        "intention": 0,
+        "time": 46.00000000000508
+      },
+      {
+        "segment": "forward_after_resume",
+        "action": "forward_backward",
+        "intention": 1,
+        "time": 47.00000000000559
+      },
+      {
+        "segment": "reset",
+        "action": "reset",
+        "intention": 0,
+        "time": 55.000000000009685,
+        "reset_state": {
+          "command_cleared": true,
+          "intent_rest": true,
+          "policy_action_norm": 0.0,
+          "window_count": 0,
+          "emergency_cleared": true
+        }
+      },
+      {
+        "segment": "final_rest",
+        "action": "turn",
+        "intention": 0,
+        "time": 1.0000000000000007
+      }
+    ],
+    "all_emergency_applied_zero": true
+  },
+  {
+    "repetition": 3,
+    "segments": [
+      {
+        "segment": "rest",
+        "mean_tail_vx": -0.0003059030281737781,
+        "mean_tail_yaw": 0.0009342017893226404,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": 0.0,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "forward",
+        "mean_tail_vx": 0.08168885458260775,
+        "mean_tail_yaw": 0.08477506280290303,
+        "command_response_seconds": 0.2999999999999936,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "rest_after_forward",
+        "mean_tail_vx": 4.360382058621326e-05,
+        "mean_tail_yaw": -0.0024438636448042865,
+        "command_response_seconds": 0.3000000000000469,
+        "physical_stop_seconds": 0.6000000000000938,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "backward",
+        "mean_tail_vx": -0.1495428913831711,
+        "mean_tail_yaw": -0.033819822143381806,
+        "command_response_seconds": 0.20000000000003126,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "rest_after_backward",
+        "mean_tail_vx": -0.00015512891299295005,
+        "mean_tail_yaw": -0.0018402579907301664,
+        "command_response_seconds": 0.2999999999999403,
+        "physical_stop_seconds": 0.6599999999998687,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "left",
+        "mean_tail_vx": -0.006435231995613625,
+        "mean_tail_yaw": 1.405558016832265,
+        "command_response_seconds": 0.2999999999999403,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "rest_after_left",
+        "mean_tail_vx": -7.313816113310168e-06,
+        "mean_tail_yaw": -0.0007533939424132351,
+        "command_response_seconds": 0.40000000000020464,
+        "physical_stop_seconds": 0.600000000000307,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "right",
+        "mean_tail_vx": 0.004357345147679249,
+        "mean_tail_yaw": -1.3698275859188949,
+        "command_response_seconds": 0.40000000000020464,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "emergency_while_right",
+        "mean_tail_vx": -0.00034981365082785486,
+        "mean_tail_yaw": 0.0010696141036673351,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "attempt_during_emergency",
+        "mean_tail_vx": 3.1727596797281878e-06,
+        "mean_tail_yaw": -0.0008366552369235693,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "resume",
+        "mean_tail_vx": -5.250438116490841e-06,
+        "mean_tail_yaw": -0.0007663564898520582,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "forward_after_resume",
+        "mean_tail_vx": 0.08000958891585469,
+        "mean_tail_yaw": 0.1213228342033851,
+        "command_response_seconds": 0.3000000000001535,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "reset",
+        "mean_tail_vx": -0.0006512160808051703,
+        "mean_tail_yaw": 0.0013515255241514587,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      },
+      {
+        "segment": "final_rest",
+        "mean_tail_vx": -0.0001688858393593288,
+        "mean_tail_yaw": 0.0009743198622505295,
+        "command_response_seconds": 0.0,
+        "physical_stop_seconds": null,
+        "falls": 0,
+        "nonzero_while_latched": 0
+      }
+    ],
+    "events": [
+      {
+        "segment": "rest",
+        "action": "turn",
+        "intention": 0,
+        "time": 0.0
+      },
+      {
+        "segment": "forward",
+        "action": "forward_backward",
+        "intention": 1,
+        "time": 2.9999999999999583
+      },
+      {
+        "segment": "rest_after_forward",
+        "action": "forward_backward",
+        "intention": 0,
+        "time": 11.00000000000032
+      },
+      {
+        "segment": "backward",
+        "action": "forward_backward",
+        "intention": 2,
+        "time": 15.000000000000945
+      },
+      {
+        "segment": "rest_after_backward",
+        "action": "forward_backward",
+        "intention": 0,
+        "time": 22.99999999999971
+      },
+      {
+        "segment": "left",
+        "action": "turn",
+        "intention": 1,
+        "time": 26.999999999998913
+      },
+      {
+        "segment": "rest_after_left",
+        "action": "turn",
+        "intention": 0,
+        "time": 32.99999999999843
+      },
+      {
+        "segment": "right",
+        "action": "turn",
+        "intention": 2,
+        "time": 37.000000000000476
+      },
+      {
+        "segment": "emergency_while_right",
+        "action": "emergency",
+        "intention": 0,
+        "time": 43.000000000003546
+      },
+      {
+        "segment": "attempt_during_emergency",
+        "action": "forward_backward",
+        "intention": 1,
+        "time": 44.00000000000406
+      },
+      {
+        "segment": "resume",
+        "action": "resume",
+        "intention": 0,
+        "time": 46.00000000000508
+      },
+      {
+        "segment": "forward_after_resume",
+        "action": "forward_backward",
+        "intention": 1,
+        "time": 47.00000000000559
+      },
+      {
+        "segment": "reset",
+        "action": "reset",
+        "intention": 0,
+        "time": 55.000000000009685,
+        "reset_state": {
+          "command_cleared": true,
+          "intent_rest": true,
+          "policy_action_norm": 0.0,
+          "window_count": 0,
+          "emergency_cleared": true
+        }
+      },
+      {
+        "segment": "final_rest",
+        "action": "turn",
+        "intention": 0,
+        "time": 1.0000000000000007
+      }
+    ],
+    "all_emergency_applied_zero": true
+  }
+]

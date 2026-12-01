@@ -1,0 +1,106 @@
+{
+  "created_utc": "2026-11-09T05:02:52.786613+00:00",
+  "repetitions": 3,
+  "starting_state": "fresh MuJoCo model/data/default standing pose, fresh persistent circuit session203, same saved left/right and forward/backward decoders",
+  "dt_seconds": 0.02,
+  "segments": [
+    [
+      "rest",
+      "turn",
+      0,
+      3
+    ],
+    [
+      "forward",
+      "forward_backward",
+      1,
+      8
+    ],
+    [
+      "rest_after_forward",
+      "forward_backward",
+      0,
+      4
+    ],
+    [
+      "backward",
+      "forward_backward",
+      2,
+      8
+    ],
+    [
+      "rest_after_backward",
+      "forward_backward",
+      0,
+      4
+    ],
+    [
+      "left",
+      "turn",
+      1,
+      6
+    ],
+    [
+      "rest_after_left",
+      "turn",
+      0,
+      4
+    ],
+    [
+      "right",
+      "turn",
+      2,
+      6
+    ],
+    [
+      "emergency_while_right",
+      "emergency",
+      0,
+      1
+    ],
+    [
+      "attempt_during_emergency",
+      "forward_backward",
+      1,
+      2
+    ],
+    [
+      "resume",
+      "resume",
+      0,
+      1
+    ],
+    [
+      "forward_after_resume",
+      "forward_backward",
+      1,
+      8
+    ],
+    [
+      "reset",
+      "reset",
+      0,
+      1
+    ],
+    [
+      "final_rest",
+      "turn",
+      0,
+      3
+    ]
+  ],
+  "criteria": {
+    "forward_body_vx_min_mps": 0.03,
+    "backward_body_vx_max_mps": -0.03,
+    "left_yaw_min_radps": 0.2,
+    "right_yaw_max_radps": -0.2,
+    "command_stop_deadline_seconds": 0.5,
+    "physical_stop_deadline_seconds": 2.0,
+    "physical_stop_abs_vx_max_mps": 0.02,
+    "physical_stop_abs_yaw_max_radps": 0.1,
+    "max_falls": 0,
+    "emergency_nonzero_applied_commands": 0,
+    "reset_policy_history_zero": true
+  },
+  "notes": "Direction measured over final half of each movement segment. Stop onset considered separately from physical stopping. Do not revise thresholds after results. Headless viewer adapter uses same DemoRuntime.step and calls the same public controls as UI. No direct robot command injection."
+}

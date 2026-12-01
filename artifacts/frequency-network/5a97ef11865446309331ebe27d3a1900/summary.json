@@ -1,0 +1,60 @@
+{
+  "turn": {
+    "supervised_extra": {
+      "balanced_accuracy": 0.3858757729401237,
+      "rest_occupancy": 0.36894062543050005,
+      "timely_movement": 0.6533333333333332,
+      "correct_occupancy": 0.2631978319783198,
+      "wrong_direction": 0.7244444444444444,
+      "sustained_stop": 0.13809523809523808,
+      "qualified_models": 0
+    },
+    "bandit_extra": {
+      "balanced_accuracy": 0.38409092945454876,
+      "rest_occupancy": 0.25693162510906,
+      "timely_movement": 0.5377777777777778,
+      "correct_occupancy": 0.20379403794037942,
+      "wrong_direction": 0.5644444444444445,
+      "sustained_stop": 0.24761904761904763,
+      "qualified_models": 0
+    },
+    "shuffle": {
+      "balanced_accuracy": 0.3109004577440732,
+      "rest_occupancy": 0.5176470588235293,
+      "timely_movement": 0.7333333333333333,
+      "correct_occupancy": 0.2211382113821138,
+      "wrong_direction": 0.7333333333333333,
+      "sustained_stop": 0.0,
+      "qualified_models": 0
+    }
+  },
+  "forward_backward": {
+    "supervised_extra": {
+      "balanced_accuracy": 0.38276982764317236,
+      "rest_occupancy": 0.38095880975340957,
+      "timely_movement": 0.5822222222222221,
+      "correct_occupancy": 0.2627642276422764,
+      "wrong_direction": 0.6311111111111113,
+      "sustained_stop": 0.16190476190476188,
+      "qualified_models": 0
+    },
+    "bandit_extra": {
+      "balanced_accuracy": 0.38393411449612497,
+      "rest_occupancy": 0.28516049042567837,
+      "timely_movement": 0.5422222222222222,
+      "correct_occupancy": 0.21701897018970187,
+      "wrong_direction": 0.5911111111111111,
+      "sustained_stop": 0.2523809523809524,
+      "qualified_models": 0
+    },
+    "shuffle": {
+      "balanced_accuracy": 0.25065758010521283,
+      "rest_occupancy": 0.47058823529411753,
+      "timely_movement": 0.4666666666666667,
+      "correct_occupancy": 0.11707317073170731,
+      "wrong_direction": 0.8666666666666667,
+      "sustained_stop": 0.0,
+      "qualified_models": 0
+    }
+  }
+}

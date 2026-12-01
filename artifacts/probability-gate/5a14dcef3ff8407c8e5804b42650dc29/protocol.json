@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-11-11T17:49:51.2715884+00:00",
+  "locked_utc": "2026-11-11T18:00:37.460180+00:00",
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    101,
+    202
+  ],
+  "training_run": 4,
+  "validation_run": 8,
+  "evaluation_run": 12,
+  "scope": "exploratory development-only, previously inspected participants",
+  "configs": [
+    null,
+    {
+      "enter": 0.65,
+      "retain": 0.5,
+      "rest": 0.5
+    },
+    {
+      "enter": 0.8,
+      "retain": 0.5,
+      "rest": 0.5
+    }
+  ],
+  "selection": "qualify movement>=.5,rest<=.05,events<=1,stop>=.8; select highest BA then lower rest; if no candidate qualifies retain original",
+  "acceptance": "evaluation BA gain>=.02, movement>=.5 and drop<=.05, rest occupancy decrease>=.05, event rate no increase, stopping drop<=.05, median/p95 response delay increase<=.2s; nonresponses separate",
+  "scoring": "v2;v1 preserved",
+  "implementation_revision": "expiry-before-retention correction; repeated development data",
+  "gate_sha256": "ec3b2f22e6fff7f495f40fdbcd6f005699d0edea206ca5ef4cdaed304ecdb07a",
+  "scorer_sha256": "bb9a5cd250df39aa37ac927e722fe5e1ba2d17b0fabfcf2bcd30a92005b9764c"
+}

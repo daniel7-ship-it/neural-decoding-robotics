@@ -1,0 +1,1 @@
+{"jobs":[{"id":"frequency-comparison","args":["-m","neuralduck.frequency_network"],"inputs":["src/neuralduck/frequency_network.py","src/neuralduck/feature_benchmark.py","src/neuralduck/eeg_stream.py","src/neuralduck/bilateral_stream.py"],"outputs":["artifacts/frequency-network-current.txt"]}]}

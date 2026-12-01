@@ -1,0 +1,110 @@
+[
+  {
+    "repetition": 1,
+    "pass_all": true,
+    "checks": {
+      "forward_direction": true,
+      "forward_after_resume_direction": true,
+      "backward_direction": true,
+      "left_direction": true,
+      "right_direction": true,
+      "rest_after_forward_command_stop": true,
+      "rest_after_forward_physical_stop": true,
+      "rest_after_backward_command_stop": true,
+      "rest_after_backward_physical_stop": true,
+      "rest_after_left_command_stop": true,
+      "rest_after_left_physical_stop": true,
+      "no_falls": true,
+      "emergency_latched_zero": true,
+      "attempt_during_emergency_ignored": true,
+      "reset_cleared_all": true,
+      "final_rest": true
+    },
+    "stops": {
+      "rest_after_forward": {
+        "command_delay_seconds": 0.3000000000000469,
+        "physical_delay_seconds": 0.8600000000001344
+      },
+      "rest_after_backward": {
+        "command_delay_seconds": 0.2999999999999403,
+        "physical_delay_seconds": 0.7799999999998448
+      },
+      "rest_after_left": {
+        "command_delay_seconds": 0.40000000000020464,
+        "physical_delay_seconds": 0.7600000000003888
+      }
+    }
+  },
+  {
+    "repetition": 2,
+    "pass_all": true,
+    "checks": {
+      "forward_direction": true,
+      "forward_after_resume_direction": true,
+      "backward_direction": true,
+      "left_direction": true,
+      "right_direction": true,
+      "rest_after_forward_command_stop": true,
+      "rest_after_forward_physical_stop": true,
+      "rest_after_backward_command_stop": true,
+      "rest_after_backward_physical_stop": true,
+      "rest_after_left_command_stop": true,
+      "rest_after_left_physical_stop": true,
+      "no_falls": true,
+      "emergency_latched_zero": true,
+      "attempt_during_emergency_ignored": true,
+      "reset_cleared_all": true,
+      "final_rest": true
+    },
+    "stops": {
+      "rest_after_forward": {
+        "command_delay_seconds": 0.3000000000000469,
+        "physical_delay_seconds": 0.8600000000001344
+      },
+      "rest_after_backward": {
+        "command_delay_seconds": 0.2999999999999403,
+        "physical_delay_seconds": 0.7799999999998448
+      },
+      "rest_after_left": {
+        "command_delay_seconds": 0.40000000000020464,
+        "physical_delay_seconds": 0.7600000000003888
+      }
+    }
+  },
+  {
+    "repetition": 3,
+    "pass_all": true,
+    "checks": {
+      "forward_direction": true,
+      "forward_after_resume_direction": true,
+      "backward_direction": true,
+      "left_direction": true,
+      "right_direction": true,
+      "rest_after_forward_command_stop": true,
+      "rest_after_forward_physical_stop": true,
+      "rest_after_backward_command_stop": true,
+      "rest_after_backward_physical_stop": true,
+      "rest_after_left_command_stop": true,
+      "rest_after_left_physical_stop": true,
+      "no_falls": true,
+      "emergency_latched_zero": true,
+      "attempt_during_emergency_ignored": true,
+      "reset_cleared_all": true,
+      "final_rest": true
+    },
+    "stops": {
+      "rest_after_forward": {
+        "command_delay_seconds": 0.3000000000000469,
+        "physical_delay_seconds": 0.8600000000001344
+      },
+      "rest_after_backward": {
+        "command_delay_seconds": 0.2999999999999403,
+        "physical_delay_seconds": 0.7799999999998448
+      },
+      "rest_after_left": {
+        "command_delay_seconds": 0.40000000000020464,
+        "physical_delay_seconds": 0.7600000000003888
+      }
+    }
+  }
+]

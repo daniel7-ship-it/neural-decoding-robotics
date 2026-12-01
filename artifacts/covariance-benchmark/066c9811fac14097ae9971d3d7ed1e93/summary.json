@@ -1,0 +1,232 @@
+{
+  "mdm": {
+    "mean_balanced_accuracy": 0.4928571428571429,
+    "recall": [
+      0.5,
+      0.48571428571428565
+    ],
+    "participants": {
+      "23": 0.5,
+      "24": 0.5,
+      "25": 0.4642857142857143,
+      "26": 0.5,
+      "27": 0.5
+    },
+    "seed_results": [
+      {
+        "subject": 23,
+        "seed": 0,
+        "balanced_accuracy": 0.5
+      },
+      {
+        "subject": 24,
+        "seed": 0,
+        "balanced_accuracy": 0.5
+      },
+      {
+        "subject": 25,
+        "seed": 0,
+        "balanced_accuracy": 0.4642857142857143
+      },
+      {
+        "subject": 26,
+        "seed": 0,
+        "balanced_accuracy": 0.5
+      },
+      {
+        "subject": 27,
+        "seed": 0,
+        "balanced_accuracy": 0.5
+      }
+    ]
+  },
+  "bandpower_lda": {
+    "mean_balanced_accuracy": 0.5839285714285715,
+    "recall": [
+      0.6714285714285715,
+      0.49642857142857133
+    ],
+    "participants": {
+      "23": 0.7410714285714286,
+      "24": 0.625,
+      "25": 0.4017857142857143,
+      "26": 0.5089285714285714,
+      "27": 0.6428571428571428
+    },
+    "seed_results": [
+      {
+        "subject": 23,
+        "seed": 0,
+        "balanced_accuracy": 0.7410714285714286
+      },
+      {
+        "subject": 24,
+        "seed": 0,
+        "balanced_accuracy": 0.625
+      },
+      {
+        "subject": 25,
+        "seed": 0,
+        "balanced_accuracy": 0.4017857142857143
+      },
+      {
+        "subject": 26,
+        "seed": 0,
+        "balanced_accuracy": 0.5089285714285714
+      },
+      {
+        "subject": 27,
+        "seed": 0,
+        "balanced_accuracy": 0.6428571428571428
+      }
+    ]
+  },
+  "time_cnn": {
+    "mean_balanced_accuracy": 0.5261904761904763,
+    "recall": [
+      0.44285714285714284,
+      0.6095238095238095
+    ],
+    "participants": {
+      "23": 0.5238095238095238,
+      "24": 0.5,
+      "25": 0.37797619047619047,
+      "26": 0.5327380952380952,
+      "27": 0.6964285714285715
+    },
+    "seed_results": [
+      {
+        "subject": 23,
+        "seed": 101,
+        "balanced_accuracy": 0.3392857142857143
+      },
+      {
+        "subject": 23,
+        "seed": 202,
+        "balanced_accuracy": 0.6160714285714286
+      },
+      {
+        "subject": 23,
+        "seed": 303,
+        "balanced_accuracy": 0.6160714285714286
+      },
+      {
+        "subject": 24,
+        "seed": 101,
+        "balanced_accuracy": 0.5
+      },
+      {
+        "subject": 24,
+        "seed": 202,
+        "balanced_accuracy": 0.5
+      },
+      {
+        "subject": 24,
+        "seed": 303,
+        "balanced_accuracy": 0.5
+      },
+      {
+        "subject": 25,
+        "seed": 101,
+        "balanced_accuracy": 0.3214285714285714
+      },
+      {
+        "subject": 25,
+        "seed": 202,
+        "balanced_accuracy": 0.4107142857142857
+      },
+      {
+        "subject": 25,
+        "seed": 303,
+        "balanced_accuracy": 0.4017857142857143
+      },
+      {
+        "subject": 26,
+        "seed": 101,
+        "balanced_accuracy": 0.5267857142857143
+      },
+      {
+        "subject": 26,
+        "seed": 202,
+        "balanced_accuracy": 0.5357142857142857
+      },
+      {
+        "subject": 26,
+        "seed": 303,
+        "balanced_accuracy": 0.5357142857142857
+      },
+      {
+        "subject": 27,
+        "seed": 101,
+        "balanced_accuracy": 0.5
+      },
+      {
+        "subject": 27,
+        "seed": 202,
+        "balanced_accuracy": 0.7946428571428572
+      },
+      {
+        "subject": 27,
+        "seed": 303,
+        "balanced_accuracy": 0.7946428571428572
+      }
+    ]
+  },
+  "paired": [
+    {
+      "comparison": [
+        "mdm",
+        "bandpower_lda"
+      ],
+      "subjects": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "differences": [
+        -0.2410714285714286,
+        -0.125,
+        0.0625,
+        -0.008928571428571397,
+        -0.1428571428571428
+      ],
+      "mean": -0.09107142857142855,
+      "ci95": [
+        -0.17857142857142855,
+        0.007142857142857162
+      ]
+    },
+    {
+      "comparison": [
+        "mdm",
+        "time_cnn"
+      ],
+      "subjects": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "differences": [
+        -0.023809523809523836,
+        0.0,
+        0.08630952380952384,
+        -0.03273809523809523,
+        -0.1964285714285715
+      ],
+      "mean": -0.03333333333333335,
+      "ci95": [
+        -0.12440476190476195,
+        0.040476190476190485
+      ]
+    }
+  ],
+  "joint_acceptance": false,
+  "scope": "within-person cross-run classification; not zero-shot subject transfer",
+  "bootstrap": "10000 participant resamples seed712; seeds averaged within participant",
+  "shuffle_mean": 0.49785714285714283,
+  "time_permutation_max_error": 3.674838211509268e-13
+}

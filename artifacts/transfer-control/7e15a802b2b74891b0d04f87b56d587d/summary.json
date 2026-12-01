@@ -1,0 +1,82 @@
+[
+  {
+    "task": "turn",
+    "arm": "current",
+    "within_raw_ba": 0.6228314894981563,
+    "cross_raw_ba": 0.39045858780670734,
+    "cross_command_ba": 0.38348696189124726,
+    "rest_occupancy": 0.1845855719336915,
+    "timely": 0.5244444444444445,
+    "qualified": 0
+  },
+  {
+    "task": "turn",
+    "arm": "regularized",
+    "within_raw_ba": 0.6403880070546737,
+    "cross_raw_ba": 0.38941582470653197,
+    "cross_command_ba": 0.36605661936905903,
+    "rest_occupancy": 0.1363539514166322,
+    "timely": 0.3688888888888889,
+    "qualified": 0
+  },
+  {
+    "task": "turn",
+    "arm": "multiple_recordings",
+    "within_raw_ba": 0.5973865640532307,
+    "cross_raw_ba": 0.43528058244489315,
+    "cross_command_ba": 0.39550553448088555,
+    "rest_occupancy": 0.22228130596500895,
+    "timely": 0.6044444444444445,
+    "qualified": 0
+  },
+  {
+    "task": "turn",
+    "arm": "calibrated",
+    "within_raw_ba": 0.6371813371813371,
+    "cross_raw_ba": 0.38066794570687124,
+    "cross_command_ba": 0.35736709051206783,
+    "rest_occupancy": 0.20458281673325066,
+    "timely": 0.4844444444444444,
+    "qualified": 0
+  },
+  {
+    "task": "forward_backward",
+    "arm": "current",
+    "within_raw_ba": 0.4826839826839827,
+    "cross_raw_ba": 0.4034918861587018,
+    "cross_command_ba": 0.39839744027692375,
+    "rest_occupancy": 0.26224089635854336,
+    "timely": 0.5200000000000001,
+    "qualified": 0
+  },
+  {
+    "task": "forward_backward",
+    "arm": "regularized",
+    "within_raw_ba": 0.45975629308962634,
+    "cross_raw_ba": 0.39843097681562295,
+    "cross_command_ba": 0.388597785908979,
+    "rest_occupancy": 0.19262708362033334,
+    "timely": 0.4088888888888889,
+    "qualified": 0
+  },
+  {
+    "task": "forward_backward",
+    "arm": "multiple_recordings",
+    "within_raw_ba": 0.458104858104858,
+    "cross_raw_ba": 0.4230127892820463,
+    "cross_command_ba": 0.4024696769284816,
+    "rest_occupancy": 0.2125967764154842,
+    "timely": 0.5599999999999999,
+    "qualified": 0
+  },
+  {
+    "task": "forward_backward",
+    "arm": "calibrated",
+    "within_raw_ba": 0.4610389610389611,
+    "cross_raw_ba": 0.40151512877575385,
+    "cross_command_ba": 0.3827133217674648,
+    "rest_occupancy": 0.1119355283096845,
+    "timely": 0.33777777777777784,
+    "qualified": 0
+  }
+]

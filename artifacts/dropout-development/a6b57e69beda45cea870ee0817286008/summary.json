@@ -1,0 +1,38 @@
+{
+  "candidate": {
+    "timely_movement_fraction": 0.25777777777777783,
+    "rest_command_occupancy": 0.06740506038480966,
+    "established_new_rest_events_per_minute": 2.914862914862914,
+    "balanced_accuracy": 0.3790899121210526,
+    "raw_accuracy": 0.4337034859258911
+  },
+  "cnn": {
+    "timely_movement_fraction": 0.5333333333333334,
+    "rest_command_occupancy": 0.20994168159066903,
+    "established_new_rest_events_per_minute": 10.718614718614713,
+    "balanced_accuracy": 0.40700356645390395,
+    "raw_accuracy": 0.4359515838855868
+  },
+  "lda": {
+    "timely_movement_fraction": 0.8666666666666666,
+    "rest_command_occupancy": 0.37478716076594576,
+    "established_new_rest_events_per_minute": 19.58441558441558,
+    "balanced_accuracy": 0.41206281633005054,
+    "raw_accuracy": 0.41733094437295115
+  },
+  "paired": {
+    "differences": [
+      -0.006720981075357013,
+      -0.05492945678871308,
+      -0.07849855389310201,
+      -0.003307827195919044,
+      0.0038885472888342543
+    ],
+    "mean": -0.027913654332851378,
+    "ci95": [
+      -0.05730731423583697,
+      -0.0011119081779053185
+    ]
+  },
+  "go": false
+}

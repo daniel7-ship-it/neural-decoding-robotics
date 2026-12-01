@@ -1,0 +1,30 @@
+{
+  "source_experiment": "artifacts\\reliability\\a98d807bbbf14d5e80e35d22fb835364",
+  "subject": 2,
+  "costs": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "tasks": {
+    "turn": [
+      8,
+      12
+    ],
+    "forward_backward": [
+      10,
+      14
+    ]
+  },
+  "method": "multiply P(rest) by exp(cost), renormalize; fixed .5 gate; own saved models; no retraining or RL",
+  "selection": "validation only: feasible first; then highest minimum movement recall among feasible; otherwise highest gated BA and explicitly unqualified; ties lower rest occupancy then lower cost",
+  "acceptance": "validation and evaluation must both have rest occupancy<=5%, timely movements>=70%, both movement decision recalls>=50%, timely sustained stopping>=80%",
+  "scope": "Repeatedly inspected single participant development; evaluation not confirmatory; no automatic deployment"
+}

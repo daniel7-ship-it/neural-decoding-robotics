@@ -1,0 +1,1 @@
+[{"start_sample":0,"end_sample":1500,"instruction":"rest"},{"start_sample":1500,"end_sample":3000,"instruction":"left_hand"},{"start_sample":3000,"end_sample":4500,"instruction":"rest"},{"start_sample":4500,"end_sample":6000,"instruction":"right_hand"}]

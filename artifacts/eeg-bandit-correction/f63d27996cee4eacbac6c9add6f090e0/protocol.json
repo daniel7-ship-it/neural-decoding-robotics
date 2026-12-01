@@ -1,0 +1,103 @@
+{
+  "created_utc": "2026-11-06T17:09:17.130080+00:00",
+  "question": "Can training-only backtracking avoid repeated rejected proposals without relaxing safety constraints?",
+  "scope": "Development-only personalized recorded-EEG contextual bandit; no fresh confirmation or robot integration",
+  "old_experiment": "artifacts\\eeg-bandit\\0610b9aad0aa48a6b4fe235a10032eb1",
+  "diagnostic_summary_hash": "945106b0faf37f068bd66f0a6cd3df02521f5de837b506f5a5d74496da7cc36b",
+  "diagnostic_evidence_hash": "e1019d4fb7e3399b23d4eddd0e1bc350942527d0be7f6602b9be763c746bc52c",
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "training_runs": [
+    4,
+    8
+  ],
+  "evaluation_run": 12,
+  "methods": [
+    "frozen",
+    "supervised",
+    "bandit"
+  ],
+  "backbone": "Original frozen CNN,16 features, frozen train-only normalization; only51head parameters,27987total",
+  "correction": "One change only: evaluate8 fixed backtracking fractions of the original Adam proposal and accept largest satisfying unchanged training-only constraints; retain proposed Adam moments if scaled step accepted; restore weights/moments if none",
+  "scales": [
+    1.0,
+    0.5,
+    0.25,
+    0.125,
+    0.0625,
+    0.03125,
+    0.015625,
+    0.0078125
+  ],
+  "gradient_attempts": 100,
+  "candidate_checks_per_attempt": 8,
+  "learning_rate": 0.003,
+  "optimizer": "Adam, gradient clip1, same full training features and initialheads for both objectives",
+  "reward_matrix": [
+    [
+      1.0,
+      -4.0,
+      -4.0
+    ],
+    [
+      -1.0,
+      1.0,
+      -2.0
+    ],
+    [
+      -1.0,
+      -2.0,
+      1.0
+    ]
+  ],
+  "loss": "same original sampled-action REINFORCE versus weighted supervised CE; KL.05,entropy.01,EMA reward baseline.9,train class weights n/(3counts)",
+  "constraints": "unchanged: mean KL<=.10; train raw rest recall>=initial-.02; each movement recall>=initial-.10",
+  "gate": "unchanged0.50,2decisions,250ms expiry; no gate search",
+  "data": "Cached training-only causal continuous2s windows/100ms decisions fromruns4+8, labels supervise rewards/CE only. Run12 labels onlyscore frozenevaluation.",
+  "selection": "Candidate steps use training metrics only; run12 not used in loss, line search, stopping or checkpoint choice. Final100-attempt weights retained.",
+  "budget": "15supervised+15bandit heads,100gradient attempts x8checks each; frozen15headcontrols; accepted budgets logged separately; no new data, architecture/reward/filter sweep",
+  "acceptance": "Same eight joint criteria as original: gain>=5pp positiveparticipantCIlowerbound,each movementrecall>=70%,timely movement>=70%,rest occupancy<=5%,established newrest<=1/min,sustainedstops>=80%,wrongdirection notincreased; alwaysrestfails",
+  "uncertainty": "Participant bootstrap10000 seed712;3seeds meanwithinperson. Development exploratory, no confirmation.",
+  "diagnosis": {
+    "supervised": {
+      "attempts": 1500,
+      "accepted": 4,
+      "reject_reasons": {
+        "KL": 0,
+        "rest_recall": 1496,
+        "left_recall": 0,
+        "right_recall": 0
+      },
+      "consecutive_identical_proposals": 1481,
+      "gradient_norm_median": 2.2188897132873535,
+      "step_norm_median": 0.021409709006547928,
+      "proposed_kl_median": 0.00590148102492094
+    },
+    "bandit": {
+      "attempts": 1500,
+      "accepted": 25,
+      "reject_reasons": {
+        "KL": 0,
+        "rest_recall": 0,
+        "left_recall": 1377,
+        "right_recall": 687
+      },
+      "consecutive_identical_proposals": 0,
+      "gradient_norm_median": 2.2069077491760254,
+      "step_norm_median": 0.020973666571080685,
+      "proposed_kl_median": 0.046593500301241875
+    }
+  },
+  "final_policy": "Never automatically download or evaluate freshcohort; root review required after thisphase, even if GO",
+  "prior_protocol_hash": "49ad38f93b59b358017c03b3533122cb76d6ccf5823701829aaf3f3312069f2f"
+}

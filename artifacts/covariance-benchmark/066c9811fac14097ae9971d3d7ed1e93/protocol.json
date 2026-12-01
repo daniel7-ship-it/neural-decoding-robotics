@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-04T17:11:35.540516+00:00",
+  "scope": "within-person cross-run classification; new participants each provide their own training run; NOT subject-independent transfer",
+  "development_subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "final_subjects": [
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "previously_inspected_subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "inventory_before_download": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020",
+    "S021",
+    "S022"
+  ],
+  "runs": {
+    "train": 4,
+    "validation": 8,
+    "evaluation": 12
+  },
+  "preprocessing": "existing eeg_pipeline CONFIG unchanged: average_all_eeg, 64 channels, causal Butterworth4 8-30Hz, offset1s duration2s, 160Hz, volts",
+  "candidates": {
+    "mdm": "pyRiemann Covariances(lwf), MDM(metric=riemann,n_jobs=1)",
+    "tangent_logistic": "Covariances(lwf), TangentSpace(metric=riemann,tsupdate=False), LogisticRegression(C=1,max_iter=500,solver=lbfgs,random_state=401)"
+  },
+  "fixed_scaling": "covariance input volts multiplied by1e6 for numerical scale; no per-session adaptation or trace normalization",
+  "maximum_candidate_configurations": 2,
+  "selection": "highest participant-mean run8 validation balanced accuracy across development subjects; tie favors MDM. Lock selected method/hash before any fresh data download",
+  "baselines": {
+    "bandpower_lda": "unchanged192 logbandpower features, train StandardScaler, shrinkage auto LDA",
+    "time_cnn": "unchanged64-16-16-2 architecture27970 parameters, train-only channel mean/std, Adam.001,60 full-batch updates, min run8 validation CE checkpoint"
+  },
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "primary": "selected covariance minus bandpowerLDA participant-mean balanced accuracy; final subjects only",
+  "secondary": "selected covariance minus seed-averaged timeCNN; class recall/confusion, participant/trial metrics, quality coverage, train/validation losses, inference time",
+  "uncertainty": {
+    "unit": "participant; neural seeds averaged first",
+    "bootstrap": 10000,
+    "seed": 712,
+    "ci": 0.95
+  },
+  "acceptance": "final selected meanBA>=.65, mean recall each class>=.60, gain>=.05 and paired95% lower bound>0 vs both matched baselines; no posthoc subject exclusion",
+  "quality": "all trials and all five people scored regardless quality flags; stratified flagged/clean summaries exploratory only; no new artifact policy",
+  "sanity": {
+    "training_resubstitution": "record train BA and neural train/validation curves",
+    "shuffled": "development only:5 fixed label permutations901..905 of selected covariance training labels, scored on developmentrun12; descriptive negative control, no selection/tuning",
+    "time_permutation": "shared sample permutation within trial preserves covariance and should preserve covariance predictions"
+  },
+  "confounds": "report common-mode reference residual, raw quality flags, covariance shrinkage/eigenvalues and class-correlated logpower; no claim of ruling out cue/muscle/eye artifacts",
+  "download_budget": "15 EDF source recordings only subjects23-27 runs4/8/12, expected~40MB; no replacement subjects; stop if missing/incompatible",
+  "cpu_budget": "2Torch/BLASthreads;15CNN fits development +15final each60updates;10development candidate fits+5final candidate fits;25development shufflefits",
+  "failure_policy": "report failures/negative results; no final tuning; no automatic live integration",
+  "fresh_final_gate": "requires selection-lock.json with protocol/source hashes; --final refuses existing final-results.json",
+  "sources": [
+    "https://mne.tools/stable/auto_examples/decoding/decoding_csp_eeg.html",
+    "https://pyriemann.readthedocs.io/en/latest/auto_examples/biosignal-mi/plot_single.html",
+    "https://pyriemann.readthedocs.io/en/latest/generated/pyriemann.classification.MDM.html",
+    "https://pyriemann.readthedocs.io/en/latest/generated/pyriemann.tangentspace.TangentSpace.html"
+  ]
+}

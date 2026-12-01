@@ -1,0 +1,26 @@
+{
+  "4": {
+    "all_accuracy": 0.6027548607074443,
+    "stable_accuracy": 0.8907707460088411,
+    "transition_accuracy": 0.2939285714285714,
+    "transition_current_instruction_fraction": 0.4749999999999998,
+    "feature_between_within": 0.2544789582490921,
+    "quality_pass": 0.42669994940124817
+  },
+  "8": {
+    "all_accuracy": 0.583994476905783,
+    "stable_accuracy": 0.8931120731120731,
+    "transition_accuracy": 0.2527380952380952,
+    "transition_current_instruction_fraction": 0.4749999999999998,
+    "feature_between_within": 0.1741726686557134,
+    "quality_pass": 0.4589718333614437
+  },
+  "12": {
+    "all_accuracy": 0.4359515838855868,
+    "stable_accuracy": 0.5295470578803912,
+    "transition_accuracy": 0.33537698412698413,
+    "transition_current_instruction_fraction": 0.4749999999999998,
+    "feature_between_within": 0.1126618318259716,
+    "quality_pass": 0.40953415415753075
+  }
+}

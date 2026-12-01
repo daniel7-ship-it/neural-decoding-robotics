@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-06T16:22:41.313308+00:00",
+  "question": "Does a second rest-inclusive training recording improve a fixed small neural decoder?",
+  "scope": "personalized cross-run replay, not subject-independent transfer or live control",
+  "development_subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "final_subjects": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "previously_inspected_subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "inventory_before_download": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020",
+    "S021",
+    "S022",
+    "S023",
+    "S024",
+    "S025",
+    "S026",
+    "S027"
+  ],
+  "arms": {
+    "one_run": [
+      4
+    ],
+    "two_runs": [
+      4,
+      8
+    ]
+  },
+  "evaluation_run": 12,
+  "classes": [
+    "rest",
+    "left",
+    "right"
+  ],
+  "annotation_map": {
+    "T0": 0,
+    "T1": 1,
+    "T2": 2
+  },
+  "preprocessing": "historical average reference, causal Butterworth4 8-30Hz,64channels,160Hz,volts; real-EDF parity required",
+  "training_windows": "2s pure-state anchors ending3/3.5/4s after onset; start>=onset+1s; runs split before windows; overlap is not independent data",
+  "continuous_windows": "2s causal lookback every100ms; initial2s acquisition excluded; end-exclusive samples available at decision; hold commands to recording end",
+  "neural": {
+    "parameters": 27987,
+    "updates": 40,
+    "learning_rate": 0.001,
+    "batch": "full",
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "checkpoint": "final40-update weights; no final-person early selection",
+    "normalization": "training-only channel mean/std, scale clip1e-8",
+    "class_weights": "training n/(3*class_count)"
+  },
+  "statistical": "192 bandpowers; train StandardScaler; shrinkage-auto lsqr LDA, uniform3class priors",
+  "maximum_configurations": "two recording arms, one architecture,3seeds, one LDA per arm; no filter/channel/architecture sweep",
+  "gate": {
+    "threshold_candidates": [
+      0.5,
+      0.65,
+      0.8
+    ],
+    "consecutive": 2,
+    "expiry_seconds": 0.25,
+    "selection": "average gated macroBA equally over people and CNN/LDA x arm groups, averaging seeds first; prefer candidates with movement recalls>=.70 each, timely movement>=.70, rest occupancy<=.05, establishednewrest<=1/min; if none choose highest macroBA and mark unqualified; tie higher threshold; one global gate",
+    "movement_deadline_seconds": 3.0,
+    "stop_deadline_seconds": 1.0,
+    "established_rest_after_seconds": 2.0
+  },
+  "metric_definitions": {
+    "classification": "all-decision and pure-window confusion/recall separate",
+    "command": "integer-sample piecewise hold, split at annotation boundaries",
+    "rest": "0->nonzero activation; direction switches not new; intersectingT0 count includes carryover; start beforeT0 is carryover; new start>=T0+2s established; earlier new separate",
+    "exposure": "exact observedT0 after initial2s; established afterT0+2s; no long-uninterrupted-rest claim",
+    "movement": "complete observed intervals; already-correct command at onset gives delay0 but rest errors counted; misses separate from responder delay quantiles",
+    "occupancy": "duration-weighted correct fraction; interruptions departures from correct; wrong direction opposite nonzero",
+    "stop": "first zero begins<=1s AND all subsequent commands remain zero throughT0; partial initialT0 excluded; incoming-moving subset recorded"
+  },
+  "primary": "paired participant-mean gated3class BA gain two-run minus one-run CNN; seed means within people",
+  "uncertainty": {
+    "bootstrap": 10000,
+    "seed": 712,
+    "unit": "participant",
+    "ci95": true,
+    "rest_rate": "person bootstrap plus descriptive one-sided Poisson zero-event upper bound; dependence caveat"
+  },
+  "acceptance": "CNNtwo gain>=.05 with positive paired95% lower bound; each movement class recall>=.70, timely movement>=.70, rest occupancy<=.05, establishednewrest<=1/min, timely sustained stops>=.80, no increase wrong-direction episode fraction vs one-run",
+  "quality": "all trials/people retained despite flags; nonfinite source fails without replacement",
+  "sanity": "person2 one-run CNN401 fixed901 training-label permutation,40updates; descriptive capacity control only",
+  "cpu": "2Torch/BLASthreads;30development+48confirmationCNNfits40updates,10+16LDAfits,1development shufflefit",
+  "download": "24EDFs28-35 runs4/8/12 only after gate/source lock;~62MB,max100MB,no replacements",
+  "final_policy": "one execution, refuse final-started.json; no final tuning",
+  "browser": "in-app only, never auto-open desktop browser",
+  "sources": [
+    "https://physionet.org/content/eegmmidb/1.0.0/",
+    "https://mne.tools/stable/generated/mne.datasets.eegbci.load_data.html"
+  ],
+  "unlabeled_padding": "Preserve full source and physical sample count; score contiguous annotated extent only; record unlabelled EOF padding<=1s separately, never label it rest. Internal gaps or larger padding fail without replacing people."
+}

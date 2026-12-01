@@ -68,3 +68,13 @@ Raw PhysioNet EDF recordings and preprocessing caches are excluded. Source-recor
 The synthetic electrode model mixes simulated neural activity and noise; it does not solve a physical scalp-voltage or tissue-conductivity model. Synthetic accuracy cannot be extrapolated to human EEG. Participants 1–22 have already been inspected, so future confirmation needs a locked evaluation protocol. Human rest detection, live EEG-to-robot control, whole-brain emulation, and clinical use remain unestablished. Some historical reports link to local logs or UI screenshots excluded from this publication.
 
 
+
+Recent research includes prerecorded human EEG replay in MuJoCo, reward-based training comparisons, recording-transfer experiments, and offline personal calibration. The evaluated candidates did not meet the movement and rest reliability criteria.
+
+- [Lab EEG intake and calibration](docs/LAB_DATA_GUIDE.md)
+- [Human EEG replay status](docs/human-eeg-demo-progress.md)
+- [Reward-driven training results](docs/human-rl-report.md)
+- [Frequency-aware decoder results](docs/frequency-network-report.md)
+- [Recording transfer and calibration results](docs/transfer-control-report.md)
+
+The repository includes selected experiment outputs and demo checkpoints. Raw EEG recordings and full experiment caches are distributed separately by their original sources or generated locally. Replay and research commands may require local datasets and upstream simulator assets. See [provenance](PROVENANCE.md).

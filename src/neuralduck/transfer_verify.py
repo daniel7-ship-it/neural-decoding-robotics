@@ -1,0 +1,24 @@
+"""Reload complete transfer experiment and reproduce evaluation inference."""
+import json
+import numpy as np,torch
+from .transfer_control import ROOT,network,read_stream,read_bilateral_stream,continuous_windows,bandpower,metrics,trial_masks
+
+def main():
+ torch.set_num_threads(2);out=ROOT/(ROOT/'artifacts/transfer-control-current.txt').read_text().strip();rows=json.loads((out/'results.json').read_text());verified=[]
+ for subject in [2,3,4,5,6]:
+  for task,runs in [('turn',[4,8,12]),('forward_backward',[6,10,14])]:
+   loader=read_stream if task=='turn' else read_bilateral_stream;streams={r:loader(next((ROOT/'data/physionet').rglob(f'S{subject:03}R{r:02}.edf')),subject,r,ROOT/'data'/('human-rest-stream-cache' if task=='turn' else 'bilateral-cache')) for r in runs};f={r:bandpower(continuous_windows(s)[0]) for r,s in streams.items()};train=trial_masks(streams[runs[0]])[0]
+   for r in [v for v in rows if v['subject']==subject and v['task']==task]:
+    stem=f"{subject}-{task}-{r['seed']}-{r['arm']}";a=torch.load(out/(stem+'.pt'),weights_only=True);features=f[runs[0]][train]
+    if r['arm']=='multiple_recordings':features=np.concatenate([features,f[runs[1]][continuous_windows(streams[runs[1]])[1]-320>=9600]])
+    np.testing.assert_array_equal(a['mean'].numpy(),features.mean(0,keepdims=True));np.testing.assert_array_equal(a['scale'].numpy(),features.std(0,keepdims=True).clip(1e-6));net=network();net.load_state_dict(a['weights'])
+    with torch.no_grad():p=net(torch.tensor((f[runs[2]]-a['mean'].numpy())/a['scale'].numpy())).softmax(1).numpy()
+    saved=np.load(out/(stem+'-evaluation.npz'));np.testing.assert_array_equal(p,saved['probabilities']);m=metrics(p,streams[runs[2]]);assert all(m[k]==r[k] for k in ['raw','gated','command']);verified.append(stem)
+ (out/'verification.json').write_text(json.dumps(dict(models=len(verified),predictions='exact',normalization='independently recomputed training-only',scoring='exact')))
+ lines=['# Pipeline and recording-transfer comparison','','All 30 recordings independently audited: channel order, MNE volts, average reference, run-specific class meanings, causal filter output exact. No discrepancy found in these checks. This does not exclude all possible acquisition or annotation problems.','','Five development participants, two tasks, three seeds, four arms; 120 checkpoints. Same own frequency-feature MLP. Whole trials separated before selecting pure windows; shared causal filter context within a recording is explicitly retained. Cross-recording evaluation uses full third recording. No new confirmatory data.','','| Task | Arm | Within-run raw BA | Cross-run command BA | Rest movement | Timely movement | Passing models |','|---|---|---:|---:|---:|---:|---:|'];summary=[]
+ for task in ['turn','forward_backward']:
+  for arm in ['current','regularized','multiple_recordings','calibrated']:
+   a=[r for r in rows if r['task']==task and r['arm']==arm];mean=lambda fun:float(np.mean([fun(r) for r in a]));row=dict(task=task,arm=arm,within_raw_ba=mean(lambda r:r['within']['balanced_accuracy']),cross_raw_ba=mean(lambda r:r['raw']['balanced_accuracy']),cross_command_ba=mean(lambda r:r['gated']['balanced_accuracy']),rest_occupancy=mean(lambda r:r['command']['rest_command_occupancy']),timely=mean(lambda r:r['command']['timely_movement_fraction']),qualified=sum(r['qualified'] for r in a));summary.append(row);lines.append(f"|{task}|{arm}|{row['within_raw_ba']:.1%}|{row['cross_command_ba']:.1%}|{row['rest_occupancy']:.1%}|{row['timely']:.1%}|{row['qualified']}|")
+ lines+=['','Within raw BA and cross command BA use different scoring; compare cross_raw_ba in summary.json for like-for-like diagnosis. Within-run estimates can still benefit from recording-specific structure even with disjoint trials.','','Calibration uses first60seconds of second recording; multiple-recording arm uses only windows entirely after60seconds. They differ in data budget and therefore are workflow comparisons, not equal-data superiority claims. Training normalization independently verified for all arms, including frozen calibration scaling. Validation uses separated base-recording trials. The early-stopped models are chosen by validation loss; current arm uses final150. No evaluation-based promotion.','','Verification: all120 reloaded probability arrays and derived scores reproduced exactly; whole-trial separation test passed. No RL added because movement/rest acceptance is unmet at cohort level. No runtime model changed. Simulator promotion requires fresh locked confirmation and both tasks meeting acceptance.','','Reproduce: .venv/Scripts/python.exe tools/run_jobs.py tools/transfer-jobs.json; PYTHONPATH=src python -m neuralduck.transfer_verify. Artifacts: '+str(out)]
+ (out/'summary.json').write_text(json.dumps(summary,indent=2));(ROOT/'docs/transfer-control-report.md').write_text('\n'.join(lines),encoding='utf-8');print(json.dumps(summary,indent=2))
+if __name__=='__main__':main()

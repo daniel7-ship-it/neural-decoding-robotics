@@ -1,0 +1,242 @@
+[
+  {
+    "speed": 0,
+    "yaw": 0,
+    "mean_body_velocity": -2.2423034334622116e-05,
+    "displacement_world": [
+      -0.00031551773481910327,
+      6.506493596352981e-06,
+      -0.00011245565244660805
+    ],
+    "minimum_height": 0.11468752351650838,
+    "minimum_upright": 0.9998726903619938,
+    "fall": false,
+    "stop_velocity": 0.00031220509942727405,
+    "direction_pass": true,
+    "stop_pass": true
+  },
+  {
+    "speed": 0,
+    "yaw": 0.1,
+    "mean_body_velocity": -3.7641913369839134e-05,
+    "displacement_world": [
+      -0.0003177617607418553,
+      -2.1792387471645437e-05,
+      -0.00011325086056999945
+    ],
+    "minimum_height": 0.11468752351650843,
+    "minimum_upright": 0.9998729883531962,
+    "fall": false,
+    "stop_velocity": 0.0003302582167543733,
+    "direction_pass": true,
+    "stop_pass": true
+  },
+  {
+    "speed": 0,
+    "yaw": -0.1,
+    "mean_body_velocity": -4.675990285250009e-05,
+    "displacement_world": [
+      -0.0003095286537666879,
+      3.722667844775723e-05,
+      -0.0001128758605238589
+    ],
+    "minimum_height": 0.1146875235165084,
+    "minimum_upright": 0.9998727327429182,
+    "fall": false,
+    "stop_velocity": 0.0003139564609864465,
+    "direction_pass": true,
+    "stop_pass": true
+  },
+  {
+    "speed": 0.15,
+    "yaw": 0,
+    "mean_body_velocity": 6.0986900402895115e-05,
+    "displacement_world": [
+      0.005919708923783787,
+      -0.00026732539611489133,
+      -0.0016227628296881513
+    ],
+    "minimum_height": 0.11447561207559018,
+    "minimum_upright": 0.9999312630911265,
+    "fall": false,
+    "stop_velocity": 0.0002620037853648682,
+    "direction_pass": false,
+    "stop_pass": true
+  },
+  {
+    "speed": 0.15,
+    "yaw": 0.1,
+    "mean_body_velocity": 8.665010669005824e-05,
+    "displacement_world": [
+      0.005974774187800067,
+      0.0003598476396877886,
+      -0.001628499360832425
+    ],
+    "minimum_height": 0.1144721505937487,
+    "minimum_upright": 0.9999313420080309,
+    "fall": false,
+    "stop_velocity": 0.00021473710700774972,
+    "direction_pass": false,
+    "stop_pass": true
+  },
+  {
+    "speed": 0.15,
+    "yaw": -0.1,
+    "mean_body_velocity": 8.24734729667398e-05,
+    "displacement_world": [
+      0.005938752466375889,
+      -0.000837720067044061,
+      -0.0016264348782636662
+    ],
+    "minimum_height": 0.11447070989243453,
+    "minimum_upright": 0.9999313986226459,
+    "fall": false,
+    "stop_velocity": 0.00027542970834019796,
+    "direction_pass": false,
+    "stop_pass": true
+  },
+  {
+    "speed": -0.15,
+    "yaw": 0,
+    "mean_body_velocity": 3.984452521876847e-05,
+    "displacement_world": [
+      -0.00033976751074137377,
+      -0.00017982226413152956,
+      -5.55811980048615e-05
+    ],
+    "minimum_height": 0.11468752351650838,
+    "minimum_upright": 0.9997016858626491,
+    "fall": false,
+    "stop_velocity": 0.00042738200198073174,
+    "direction_pass": false,
+    "stop_pass": true
+  },
+  {
+    "speed": -0.15,
+    "yaw": 0.1,
+    "mean_body_velocity": 4.440864147937873e-05,
+    "displacement_world": [
+      -0.0003348126014087577,
+      -0.00020596995563483783,
+      -5.4549295501513106e-05
+    ],
+    "minimum_height": 0.11468752351650843,
+    "minimum_upright": 0.9997031865525039,
+    "fall": false,
+    "stop_velocity": 0.0003696038141788449,
+    "direction_pass": false,
+    "stop_pass": true
+  },
+  {
+    "speed": -0.15,
+    "yaw": -0.1,
+    "mean_body_velocity": 3.689077198544055e-05,
+    "displacement_world": [
+      -0.0003701551205853483,
+      -0.0001418538751845654,
+      -5.656956727378981e-05
+    ],
+    "minimum_height": 0.1146875235165084,
+    "minimum_upright": 0.9996970394127688,
+    "fall": false,
+    "stop_velocity": 0.0003188021729852153,
+    "direction_pass": false,
+    "stop_pass": true
+  },
+  {
+    "speed": 0.3,
+    "yaw": 0,
+    "mean_body_velocity": 0.07984568646177649,
+    "displacement_world": [
+      0.44595563620561585,
+      0.03974533237119924,
+      0.0007373547699753846
+    ],
+    "minimum_height": 0.11279407993501057,
+    "minimum_upright": 0.9969864855889395,
+    "fall": false,
+    "stop_velocity": 0.0001883358538179891,
+    "direction_pass": true,
+    "stop_pass": true
+  },
+  {
+    "speed": 0.3,
+    "yaw": 0.1,
+    "mean_body_velocity": 0.08071304522454739,
+    "displacement_world": [
+      0.44061250534843455,
+      0.08952476264829563,
+      0.0010803964396400856
+    ],
+    "minimum_height": 0.11279049801476622,
+    "minimum_upright": 0.9970602696082173,
+    "fall": false,
+    "stop_velocity": 0.00017632434535698848,
+    "direction_pass": true,
+    "stop_pass": true
+  },
+  {
+    "speed": 0.3,
+    "yaw": -0.1,
+    "mean_body_velocity": 0.08089495105668902,
+    "displacement_world": [
+      0.44935144718314757,
+      -0.010758983956139136,
+      0.0023336730779412035
+    ],
+    "minimum_height": 0.11279123503834179,
+    "minimum_upright": 0.9969249655188244,
+    "fall": false,
+    "stop_velocity": 0.00016711986316522598,
+    "direction_pass": true,
+    "stop_pass": true
+  },
+  {
+    "speed": -0.3,
+    "yaw": 0,
+    "mean_body_velocity": 2.381059928211471e-06,
+    "displacement_world": [
+      -0.00036729675253221653,
+      0.0005296714598385646,
+      -0.00029126981354098136
+    ],
+    "minimum_height": 0.11468752351650838,
+    "minimum_upright": 0.9997933341869691,
+    "fall": false,
+    "stop_velocity": 0.00025308477188445977,
+    "direction_pass": false,
+    "stop_pass": true
+  },
+  {
+    "speed": -0.3,
+    "yaw": 0.1,
+    "mean_body_velocity": 1.7396414673953586e-05,
+    "displacement_world": [
+      -0.00039503303990768505,
+      0.000494495427871049,
+      -0.00028865309302340825
+    ],
+    "minimum_height": 0.11468752351650843,
+    "minimum_upright": 0.9997943243046922,
+    "fall": false,
+    "stop_velocity": 0.00023584786265928414,
+    "direction_pass": false,
+    "stop_pass": true
+  },
+  {
+    "speed": -0.3,
+    "yaw": -0.1,
+    "mean_body_velocity": 2.0367601908759525e-05,
+    "displacement_world": [
+      -0.00027174955911166794,
+      0.000584441313019734,
+      -0.00028626709526262395
+    ],
+    "minimum_height": 0.1146875235165084,
+    "minimum_upright": 0.9997897897497224,
+    "fall": false,
+    "stop_velocity": 0.00017056882133601904,
+    "direction_pass": false,
+    "stop_pass": true
+  }
+]

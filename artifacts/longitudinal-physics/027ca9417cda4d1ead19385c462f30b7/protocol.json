@@ -1,0 +1,15 @@
+{
+  "speeds": [
+    0,
+    0.05,
+    -0.05
+  ],
+  "repetitions": 3,
+  "settle_seconds": 2,
+  "movement_seconds": 6,
+  "stop_seconds": 3,
+  "fall": "trunk height<0.10m or local upright cosine<0.5",
+  "direction": "mean last4s body velocity sign and magnitude>=.01m/s",
+  "stop": "mean last1s absolute forward velocity<=.02m/s",
+  "starting_pose": "default plus yaw0,0.1,-0.1rad"
+}

@@ -1,0 +1,48 @@
+{
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "tasks": {
+    "turn": [
+      4,
+      8,
+      12
+    ],
+    "forward_backward": [
+      6,
+      10,
+      14
+    ]
+  },
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "architecture": [
+    192,
+    32,
+    3
+  ],
+  "arms": [
+    "current",
+    "regularized",
+    "multiple_recordings",
+    "calibrated"
+  ],
+  "updates": 150,
+  "batch": 96,
+  "lr": 0.001,
+  "regularization": "Adam weight_decay .01, normalized feature Gaussian noise .1, 5% channels masked across all3bands",
+  "early_selection": "minimum validation loss checked every10 updates, fixed maximum150; current final150",
+  "within_split": "pure2s windows; class-stratified annotation order modulo5:0,1,2train;3validation;4holdout; full trial membership; same continuous filter context",
+  "multi": "base training trials plus second recording after60seconds; second first60reserved for calibration arm",
+  "calibration": "regularized model +30 supervised updates on first60seconds second run; base validation selects final10/20/30; normalization fixed; final recording untouched by adaptation",
+  "evaluation": "third recording complete continuous scoring; previously inspected development only",
+  "acceptance": "movement recalls>=.5, timely>=.7, rest occupancy<=.05, sustained stop>=.8; both tasks; no automatic simulator promotion",
+  "rl": "deferred pending recognition and acceptance"
+}

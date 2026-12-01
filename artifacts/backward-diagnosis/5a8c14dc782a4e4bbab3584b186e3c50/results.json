@@ -1,0 +1,98 @@
+[
+  {
+    "speed": 0.3,
+    "yaw": 0,
+    "mean_body_velocity": 0.07984568646177649,
+    "displacement_world": [
+      0.44595563620561585,
+      0.03974533237119924,
+      0.0007373547699753846
+    ],
+    "minimum_height": 0.11279407993501057,
+    "minimum_upright": 0.9969864855889395,
+    "fall": false,
+    "stop_velocity": 0.0001883358538179891,
+    "direction_pass": true,
+    "stop_pass": true
+  },
+  {
+    "speed": 0.3,
+    "yaw": 0.1,
+    "mean_body_velocity": 0.08071304522454739,
+    "displacement_world": [
+      0.44061250534843455,
+      0.08952476264829563,
+      0.0010803964396400856
+    ],
+    "minimum_height": 0.11279049801476622,
+    "minimum_upright": 0.9970602696082173,
+    "fall": false,
+    "stop_velocity": 0.00017632434535698848,
+    "direction_pass": true,
+    "stop_pass": true
+  },
+  {
+    "speed": 0.3,
+    "yaw": -0.1,
+    "mean_body_velocity": 0.08089495105668902,
+    "displacement_world": [
+      0.44935144718314757,
+      -0.010758983956139136,
+      0.0023336730779412035
+    ],
+    "minimum_height": 0.11279123503834179,
+    "minimum_upright": 0.9969249655188244,
+    "fall": false,
+    "stop_velocity": 0.00016711986316522598,
+    "direction_pass": true,
+    "stop_pass": true
+  },
+  {
+    "speed": -0.4,
+    "yaw": 0,
+    "mean_body_velocity": -0.15224540416151286,
+    "displacement_world": [
+      -0.7948071284699819,
+      -0.15429894457521243,
+      -0.00027480430131349154
+    ],
+    "minimum_height": 0.11468752351650838,
+    "minimum_upright": 0.9968474876420633,
+    "fall": false,
+    "stop_velocity": 0.00018784677605680145,
+    "direction_pass": true,
+    "stop_pass": true
+  },
+  {
+    "speed": -0.4,
+    "yaw": 0.1,
+    "mean_body_velocity": -0.15110386025160552,
+    "displacement_world": [
+      -0.7601269023219417,
+      -0.2573903170137766,
+      -0.0009918605010135056
+    ],
+    "minimum_height": 0.11468752351650843,
+    "minimum_upright": 0.996831152986637,
+    "fall": false,
+    "stop_velocity": 0.00021201155947437656,
+    "direction_pass": true,
+    "stop_pass": true
+  },
+  {
+    "speed": -0.4,
+    "yaw": -0.1,
+    "mean_body_velocity": -0.15098613332957028,
+    "displacement_world": [
+      -0.8042917054594064,
+      -0.03884781663670375,
+      0.00108810709387204
+    ],
+    "minimum_height": 0.11460627680449352,
+    "minimum_upright": 0.9968887105083728,
+    "fall": false,
+    "stop_velocity": 0.0001588579707822646,
+    "direction_pass": true,
+    "stop_pass": true
+  }
+]

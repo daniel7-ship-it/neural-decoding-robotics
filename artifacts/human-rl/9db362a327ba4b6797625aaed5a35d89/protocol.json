@@ -1,0 +1,35 @@
+{
+  "method": "REINFORCE contextual bandit; recorded EEG actions cannot change recordings; not closed-loop robot RL",
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "adaptation_run": 4,
+  "validation_run": 8,
+  "evaluation_run": 12,
+  "scope": "Previously inspected development subjects/runs; exploratory, not fresh confirmation",
+  "updates": 30,
+  "lr": 0.0003,
+  "batch": 192,
+  "kl_weight": 0.2,
+  "trainable": "final Linear16->3 head only; own existing feature extractor fixed",
+  "reward": {
+    "correct": 1,
+    "movement_during_rest": -4,
+    "missed_movement": -1,
+    "wrong_direction": -2
+  },
+  "gate": 0.5,
+  "selection": "final update only; no gate search; retain original unless mean gated BA gains >=.02, movement recalls both >=.5 and rest occupancy increases <=.01",
+  "inference": "electrode windows only; labels used by training reward and scoring only",
+  "original": "one_run seed101 personalized decoder; equal recording exposure for frozen comparison",
+  "evaluation": "updates disabled; all seeds reported; no final tuning"
+}

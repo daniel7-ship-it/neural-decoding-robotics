@@ -1,0 +1,2286 @@
+{
+  "gate": {
+    "threshold": 0.5,
+    "balanced_accuracy": 0.4064238179611442,
+    "qualified": false,
+    "recall": [
+      0.7090652982504476,
+      0.1692145760743322,
+      0.3409915795586528
+    ],
+    "rest_occupancy": 0.2909347017495522,
+    "established_events_per_minute": 12.559884559884559
+  },
+  "groups": {
+    "cnn_one_run": {
+      "raw_ba": 0.38588468728622427,
+      "pure_raw_ba": 0.49691102448751706,
+      "gated_ba": 0.3724864742026016,
+      "quality": 0.6022002023950077,
+      "rest_seconds": 59.91250000000002,
+      "established_rest_seconds": 31.912500000000005,
+      "rest_command_occupancy": 0.40838428643544555,
+      "established_rest_command_occupancy": 0.3079428629270401,
+      "false_rest_events": 21.0,
+      "carryover_rest_events": 7.333333333333334,
+      "new_rest_events": 13.666666666666668,
+      "early_new_rest_events": 6.416666666666667,
+      "established_new_rest_events": 7.25,
+      "all_rest_events_per_minute": 21.06536689931776,
+      "established_new_rest_events_per_minute": 13.669036659542986,
+      "movement_episodes": 15.0,
+      "missed_movement_episodes": 4.5,
+      "timely_movement_fraction": 0.6416666666666666,
+      "correct_command_occupancy": 0.2646915247654105,
+      "interruptions": 9.041666666666666,
+      "wrong_direction_episodes": 6.791666666666667,
+      "wrong_direction_episode_fraction": 0.4527777777777777,
+      "timely_sustained_stop_fraction": 0.25297619047619047,
+      "eligible_stop_episodes": 14.0,
+      "incoming_movement_stop_episodes": 7.791666666666667,
+      "incoming_movement_stop_successes": 0.9166666666666666,
+      "raw_timely_movement_fraction": 0.7333333333333333,
+      "raw_rest_command_occupancy": 0.46350926744336196,
+      "raw_established_new_rest_events_per_minute": 12.122924543810617,
+      "raw_timely_sustained_stop_fraction": 0.26488095238095233,
+      "recall": [
+        0.5916157135645543,
+        0.2548272357723577,
+        0.2710164732708926
+      ],
+      "raw_recall": [
+        0.536490732556638,
+        0.3097415795586527,
+        0.3114217497433821
+      ],
+      "participants": [
+        {
+          "person": 28,
+          "raw_ba": 0.3908035571952358,
+          "pure_raw_ba": 0.4197152935248174,
+          "gated_ba": 0.3691495297305914,
+          "recall": [
+            0.5591036414565826,
+            0.23228803716608595,
+            0.31605691056910573
+          ],
+          "quality": 0.0,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.3621353419416547,
+              "gated_ba": 0.32706155632984896
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.39716301154608186,
+              "gated_ba": 0.38061248889799826
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.41311231809797094,
+              "gated_ba": 0.39977454396392703
+            }
+          ],
+          "rest_seconds": 59.50000000000002,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.4408963585434173,
+          "established_rest_command_occupancy": 0.4095238095238094,
+          "false_rest_events": 30.333333333333332,
+          "carryover_rest_events": 5.0,
+          "new_rest_events": 25.333333333333332,
+          "early_new_rest_events": 14.0,
+          "established_new_rest_events": 11.333333333333334,
+          "all_rest_events_per_minute": 30.588235294117638,
+          "established_new_rest_events_per_minute": 21.58730158730158,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 3.6666666666666665,
+          "timely_movement_fraction": 0.7555555555555555,
+          "correct_command_occupancy": 0.27696476964769645,
+          "interruptions": 12.666666666666666,
+          "wrong_direction_episodes": 10.333333333333334,
+          "wrong_direction_episode_fraction": 0.6888888888888888,
+          "timely_sustained_stop_fraction": 0.09523809523809523,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 5.666666666666667,
+          "incoming_movement_stop_successes": 0.6666666666666666,
+          "raw_recall": [
+            0.42633053221288514,
+            0.36701509872241583,
+            0.3790650406504065
+          ],
+          "raw_timely_movement_fraction": 0.8444444444444444,
+          "raw_rest_command_occupancy": 0.5736694677871147,
+          "raw_established_new_rest_events_per_minute": 22.222222222222214,
+          "raw_timely_sustained_stop_fraction": 0.09523809523809523
+        },
+        {
+          "person": 29,
+          "raw_ba": 0.40158353405202313,
+          "pure_raw_ba": 0.5335148827463475,
+          "gated_ba": 0.3945479867070962,
+          "recall": [
+            0.47371364653243847,
+            0.28106852497096396,
+            0.4288617886178862
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.410596387843073,
+              "gated_ba": 0.40831832814972446
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.38888953846393687,
+              "gated_ba": 0.3762111326770026
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.4052646758490595,
+              "gated_ba": 0.3991144992945615
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.5262863534675616,
+          "established_rest_command_occupancy": 0.38080168776371304,
+          "false_rest_events": 21.666666666666668,
+          "carryover_rest_events": 11.0,
+          "new_rest_events": 10.666666666666666,
+          "early_new_rest_events": 4.0,
+          "established_new_rest_events": 6.666666666666667,
+          "all_rest_events_per_minute": 21.81208053691275,
+          "established_new_rest_events_per_minute": 12.658227848101262,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 0.6666666666666666,
+          "timely_movement_fraction": 0.7555555555555555,
+          "correct_command_occupancy": 0.35989159891598915,
+          "interruptions": 9.666666666666666,
+          "wrong_direction_episodes": 7.333333333333333,
+          "wrong_direction_episode_fraction": 0.48888888888888893,
+          "timely_sustained_stop_fraction": 0.11904761904761903,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 12.0,
+          "incoming_movement_stop_successes": 0.6666666666666666,
+          "raw_recall": [
+            0.4457494407158837,
+            0.30778164924506385,
+            0.4512195121951219
+          ],
+          "raw_timely_movement_fraction": 0.8000000000000002,
+          "raw_rest_command_occupancy": 0.5542505592841162,
+          "raw_established_new_rest_events_per_minute": 13.924050632911388,
+          "raw_timely_sustained_stop_fraction": 0.11904761904761903
+        },
+        {
+          "person": 30,
+          "raw_ba": 0.28235793144125115,
+          "pure_raw_ba": 0.3169484390099218,
+          "gated_ba": 0.28134849181665356,
+          "recall": [
+            0.5917225950782998,
+            0.20121951219512194,
+            0.05110336817653891
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.30170065243317823,
+              "gated_ba": 0.294257496745629
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.270775358760299,
+              "gated_ba": 0.26581195581850353
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.27459778313027616,
+              "gated_ba": 0.2839760228858281
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.40827740492170017,
+          "established_rest_command_occupancy": 0.34704641350210963,
+          "false_rest_events": 26.333333333333332,
+          "carryover_rest_events": 4.666666666666667,
+          "new_rest_events": 21.666666666666668,
+          "early_new_rest_events": 11.333333333333334,
+          "established_new_rest_events": 10.333333333333334,
+          "all_rest_events_per_minute": 26.510067114093953,
+          "established_new_rest_events_per_minute": 19.620253164556956,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 6.333333333333333,
+          "timely_movement_fraction": 0.5333333333333333,
+          "correct_command_occupancy": 0.1311653116531165,
+          "interruptions": 8.666666666666666,
+          "wrong_direction_episodes": 10.333333333333334,
+          "wrong_direction_episode_fraction": 0.6888888888888888,
+          "timely_sustained_stop_fraction": 0.023809523809523808,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 5.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.4748322147651007,
+            0.27235772357723576,
+            0.09988385598141696
+          ],
+          "raw_timely_movement_fraction": 0.6888888888888888,
+          "raw_rest_command_occupancy": 0.5251677852348993,
+          "raw_established_new_rest_events_per_minute": 14.556962025316452,
+          "raw_timely_sustained_stop_fraction": 0.0
+        },
+        {
+          "person": 31,
+          "raw_ba": 0.39335587893694063,
+          "pure_raw_ba": 0.523418997228521,
+          "gated_ba": 0.3919985880531074,
+          "recall": [
+            0.6100840336134453,
+            0.38908246225319393,
+            0.17682926829268295
+          ],
+          "quality": 0.8016528925619836,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.38551103368176537,
+              "gated_ba": 0.38410534945685587
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.3912652866024458,
+              "gated_ba": 0.3898800983808157
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.4032913165266107,
+              "gated_ba": 0.40201031632165063
+            }
+          ],
+          "rest_seconds": 59.50000000000002,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.38991596638655457,
+          "established_rest_command_occupancy": 0.26455026455026454,
+          "false_rest_events": 18.333333333333332,
+          "carryover_rest_events": 8.0,
+          "new_rest_events": 10.333333333333334,
+          "early_new_rest_events": 4.0,
+          "established_new_rest_events": 6.333333333333333,
+          "all_rest_events_per_minute": 18.487394957983188,
+          "established_new_rest_events_per_minute": 12.063492063492058,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 3.0,
+          "timely_movement_fraction": 0.7111111111111111,
+          "correct_command_occupancy": 0.275880758807588,
+          "interruptions": 12.666666666666666,
+          "wrong_direction_episodes": 9.333333333333334,
+          "wrong_direction_episode_fraction": 0.6222222222222222,
+          "timely_sustained_stop_fraction": 0.2619047619047619,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 9.0,
+          "incoming_movement_stop_successes": 1.6666666666666667,
+          "raw_recall": [
+            0.5781512605042017,
+            0.41695702671312423,
+            0.18495934959349594
+          ],
+          "raw_timely_movement_fraction": 0.7333333333333333,
+          "raw_rest_command_occupancy": 0.4218487394957983,
+          "raw_established_new_rest_events_per_minute": 9.52380952380952,
+          "raw_timely_sustained_stop_fraction": 0.3095238095238095
+        },
+        {
+          "person": 32,
+          "raw_ba": 0.39045286647245864,
+          "pure_raw_ba": 0.4418934240362811,
+          "gated_ba": 0.3599019122509726,
+          "recall": [
+            0.9907103825136612,
+            0.05342624854819977,
+            0.03556910569105691
+          ],
+          "quality": 0.0024489795918367346,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.3921836027493764,
+              "gated_ba": 0.3657689305230289
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.40554016488642636,
+              "gated_ba": 0.3675453628072581
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.37363483178157303,
+              "gated_ba": 0.34639144342263095
+            }
+          ],
+          "rest_seconds": 61.00000000000002,
+          "established_rest_seconds": 32.99999999999999,
+          "rest_command_occupancy": 0.009289617486338794,
+          "established_rest_command_occupancy": 0.0,
+          "false_rest_events": 1.0,
+          "carryover_rest_events": 0.6666666666666666,
+          "new_rest_events": 0.3333333333333333,
+          "early_new_rest_events": 0.3333333333333333,
+          "established_new_rest_events": 0.0,
+          "all_rest_events_per_minute": 0.9836065573770489,
+          "established_new_rest_events_per_minute": 0.0,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 12.0,
+          "timely_movement_fraction": 0.15555555555555556,
+          "correct_command_occupancy": 0.043902439024390234,
+          "interruptions": 3.0,
+          "wrong_direction_episodes": 0.6666666666666666,
+          "wrong_direction_episode_fraction": 0.044444444444444446,
+          "timely_sustained_stop_fraction": 1.0,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 0.6666666666666666,
+          "incoming_movement_stop_successes": 0.6666666666666666,
+          "raw_recall": [
+            0.9830601092896174,
+            0.10801393728222995,
+            0.08028455284552845
+          ],
+          "raw_timely_movement_fraction": 0.3333333333333333,
+          "raw_rest_command_occupancy": 0.016939890710382512,
+          "raw_established_new_rest_events_per_minute": 0.0,
+          "raw_timely_sustained_stop_fraction": 1.0
+        },
+        {
+          "person": 33,
+          "raw_ba": 0.44279053084648495,
+          "pure_raw_ba": 0.6449294532627866,
+          "gated_ba": 0.40970428821935284,
+          "recall": [
+            0.6621848739495798,
+            0.34843205574912894,
+            0.2184959349593496
+          ],
+          "quality": 0.30247933884297523,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.4466847714695635,
+              "gated_ba": 0.4132523741203799
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.4299736967957915,
+              "gated_ba": 0.402391200382592
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.4517131242740999,
+              "gated_ba": 0.41346929015508643
+            }
+          ],
+          "rest_seconds": 59.50000000000002,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.33781512605042013,
+          "established_rest_command_occupancy": 0.25396825396825395,
+          "false_rest_events": 17.333333333333332,
+          "carryover_rest_events": 9.0,
+          "new_rest_events": 8.333333333333334,
+          "early_new_rest_events": 3.0,
+          "established_new_rest_events": 5.333333333333333,
+          "all_rest_events_per_minute": 17.47899159663865,
+          "established_new_rest_events_per_minute": 10.158730158730156,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 4.0,
+          "timely_movement_fraction": 0.7333333333333333,
+          "correct_command_occupancy": 0.2791327913279133,
+          "interruptions": 4.333333333333333,
+          "wrong_direction_episodes": 1.3333333333333333,
+          "wrong_direction_episode_fraction": 0.08888888888888889,
+          "timely_sustained_stop_fraction": 0.35714285714285715,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 9.333333333333334,
+          "incoming_movement_stop_successes": 2.0,
+          "raw_recall": [
+            0.6554621848739496,
+            0.3995354239256678,
+            0.2733739837398374
+          ],
+          "raw_timely_movement_fraction": 0.8444444444444444,
+          "raw_rest_command_occupancy": 0.34453781512605036,
+          "raw_established_new_rest_events_per_minute": 10.158730158730156,
+          "raw_timely_sustained_stop_fraction": 0.4047619047619047
+        },
+        {
+          "person": 34,
+          "raw_ba": 0.3513850338496935,
+          "pure_raw_ba": 0.5233961881913718,
+          "gated_ba": 0.35082758125689223,
+          "recall": [
+            0.5022371364653243,
+            0.16492450638792103,
+            0.38532110091743116
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.356054705708773,
+              "gated_ba": 0.35380811166912585
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.3450315065352137,
+              "gated_ba": 0.3491558492159201
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.35306888930509367,
+              "gated_ba": 0.34951878288563076
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.4977628635346756,
+          "established_rest_command_occupancy": 0.34704641350210963,
+          "false_rest_events": 23.0,
+          "carryover_rest_events": 9.0,
+          "new_rest_events": 14.0,
+          "early_new_rest_events": 7.333333333333333,
+          "established_new_rest_events": 6.666666666666667,
+          "all_rest_events_per_minute": 23.154362416107375,
+          "established_new_rest_events_per_minute": 12.658227848101262,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 4.0,
+          "timely_movement_fraction": 0.6666666666666666,
+          "correct_command_occupancy": 0.28230184581976114,
+          "interruptions": 7.0,
+          "wrong_direction_episodes": 7.333333333333333,
+          "wrong_direction_episode_fraction": 0.48888888888888893,
+          "timely_sustained_stop_fraction": 0.16666666666666666,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 9.333333333333334,
+          "incoming_movement_stop_successes": 1.6666666666666667,
+          "raw_recall": [
+            0.4491051454138702,
+            0.19628339140534265,
+            0.40876656472986744
+          ],
+          "raw_timely_movement_fraction": 0.7333333333333333,
+          "raw_rest_command_occupancy": 0.5508948545861297,
+          "raw_established_new_rest_events_per_minute": 12.658227848101262,
+          "raw_timely_sustained_stop_fraction": 0.19047619047619047
+        },
+        {
+          "person": 35,
+          "raw_ba": 0.43434816549570643,
+          "pure_raw_ba": 0.5714715179000893,
+          "gated_ba": 0.42241341558614653,
+          "recall": [
+            0.34316939890710385,
+            0.36817653890824625,
+            0.5558943089430893
+          ],
+          "quality": 0.7110204081632653,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.4139153862264618,
+              "gated_ba": 0.408076293292207
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.44318939091030246,
+              "gated_ba": 0.42959911273585805
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.4459397193503551,
+              "gated_ba": 0.42956484073037454
+            }
+          ],
+          "rest_seconds": 61.00000000000002,
+          "established_rest_seconds": 32.99999999999999,
+          "rest_command_occupancy": 0.656830601092896,
+          "established_rest_command_occupancy": 0.4606060606060607,
+          "false_rest_events": 30.0,
+          "carryover_rest_events": 11.333333333333334,
+          "new_rest_events": 18.666666666666668,
+          "early_new_rest_events": 7.333333333333333,
+          "established_new_rest_events": 11.333333333333334,
+          "all_rest_events_per_minute": 29.508196721311467,
+          "established_new_rest_events_per_minute": 20.60606060606061,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 2.3333333333333335,
+          "timely_movement_fraction": 0.8222222222222223,
+          "correct_command_occupancy": 0.46829268292682924,
+          "interruptions": 14.333333333333334,
+          "wrong_direction_episodes": 7.666666666666667,
+          "wrong_direction_episode_fraction": 0.5111111111111111,
+          "timely_sustained_stop_fraction": 0.0,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 11.333333333333334,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.2792349726775956,
+            0.40998838559814166,
+            0.6138211382113821
+          ],
+          "raw_timely_movement_fraction": 0.888888888888889,
+          "raw_rest_command_occupancy": 0.7207650273224041,
+          "raw_established_new_rest_events_per_minute": 13.939393939393943,
+          "raw_timely_sustained_stop_fraction": 0.0
+        }
+      ],
+      "total_rest_seconds": 479.3000000000002,
+      "total_established_rest_seconds": 255.30000000000004,
+      "total_false_rest_events": 168.0,
+      "total_carryover_rest_events": 58.666666666666664,
+      "total_new_rest_events": 109.33333333333333,
+      "total_early_new_rest_events": 51.333333333333336,
+      "total_established_new_rest_events": 58.0,
+      "total_movement_episodes": 120.0,
+      "total_missed_movement_episodes": 36.0,
+      "total_wrong_direction_episodes": 54.333333333333336,
+      "total_interruptions": 72.33333333333333,
+      "total_eligible_stop_episodes": 112.0,
+      "total_incoming_movement_stop_episodes": 62.333333333333336,
+      "total_incoming_movement_stop_successes": 7.333333333333333,
+      "incoming_movement_stop_success_fraction": 0.1176470588235294,
+      "pooled_established_rate": 13.631022326674499,
+      "established_rate_person_bootstrap95": [
+        8.489096573208723,
+        17.953201144202435
+      ],
+      "zero_event_one_sided95_upper_per_minute": null,
+      "descriptive_pooled_responder_delay_median": 1.7,
+      "descriptive_pooled_responder_delay_p95": 3.4
+    },
+    "cnn_two_runs": {
+      "raw_ba": 0.41202391906096625,
+      "pure_raw_ba": 0.537528160570717,
+      "gated_ba": 0.38691319833291565,
+      "quality": 0.6022002023950077,
+      "rest_seconds": 59.91250000000002,
+      "established_rest_seconds": 31.912500000000005,
+      "rest_command_occupancy": 0.3824737161890831,
+      "established_rest_command_occupancy": 0.2704796990398256,
+      "false_rest_events": 19.916666666666664,
+      "carryover_rest_events": 7.458333333333334,
+      "new_rest_events": 12.458333333333332,
+      "early_new_rest_events": 6.125,
+      "established_new_rest_events": 6.333333333333334,
+      "all_rest_events_per_minute": 19.98678451466404,
+      "established_new_rest_events_per_minute": 11.975268051217416,
+      "movement_episodes": 15.0,
+      "missed_movement_episodes": 3.75,
+      "timely_movement_fraction": 0.6333333333333333,
+      "correct_command_occupancy": 0.2714181518851019,
+      "interruptions": 9.375,
+      "wrong_direction_episodes": 6.875,
+      "wrong_direction_episode_fraction": 0.45833333333333337,
+      "timely_sustained_stop_fraction": 0.23214285714285712,
+      "eligible_stop_episodes": 14.0,
+      "incoming_movement_stop_episodes": 8.0,
+      "incoming_movement_stop_successes": 0.7916666666666667,
+      "raw_timely_movement_fraction": 0.7916666666666666,
+      "raw_rest_command_occupancy": 0.44431980488311507,
+      "raw_established_new_rest_events_per_minute": 10.475459842548448,
+      "raw_timely_sustained_stop_fraction": 0.19047619047619047,
+      "recall": [
+        0.6175262838109168,
+        0.266713850174216,
+        0.2764994610136141
+      ],
+      "raw_recall": [
+        0.5556801951168848,
+        0.33414997096399535,
+        0.34624159110201846
+      ],
+      "participants": [
+        {
+          "person": 28,
+          "raw_ba": 0.3758676641388263,
+          "pure_raw_ba": 0.4036092214663644,
+          "gated_ba": 0.35297078180865843,
+          "recall": [
+            0.596078431372549,
+            0.2880371660859466,
+            0.17479674796747968
+          ],
+          "quality": 0.0,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.38653241784518694,
+              "gated_ba": 0.35672098107535694
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.38097287695566034,
+              "gated_ba": 0.35763646922183506
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.3600976976156316,
+              "gated_ba": 0.3445548951287832
+            }
+          ],
+          "rest_seconds": 59.50000000000002,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.40392156862745093,
+          "established_rest_command_occupancy": 0.37566137566137564,
+          "false_rest_events": 25.333333333333332,
+          "carryover_rest_events": 5.333333333333333,
+          "new_rest_events": 20.0,
+          "early_new_rest_events": 10.666666666666666,
+          "established_new_rest_events": 9.333333333333334,
+          "all_rest_events_per_minute": 25.546218487394952,
+          "established_new_rest_events_per_minute": 17.77777777777777,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 5.0,
+          "timely_movement_fraction": 0.6444444444444444,
+          "correct_command_occupancy": 0.22764227642276422,
+          "interruptions": 10.666666666666666,
+          "wrong_direction_episodes": 11.333333333333334,
+          "wrong_direction_episode_fraction": 0.7555555555555555,
+          "timely_sustained_stop_fraction": 0.16666666666666666,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 6.666666666666667,
+          "incoming_movement_stop_successes": 0.6666666666666666,
+          "raw_recall": [
+            0.5002801120448179,
+            0.38443670150987225,
+            0.24288617886178862
+          ],
+          "raw_timely_movement_fraction": 0.8222222222222223,
+          "raw_rest_command_occupancy": 0.4997198879551821,
+          "raw_established_new_rest_events_per_minute": 19.682539682539677,
+          "raw_timely_sustained_stop_fraction": 0.07142857142857142
+        },
+        {
+          "person": 29,
+          "raw_ba": 0.4019723047182533,
+          "pure_raw_ba": 0.591151439478745,
+          "gated_ba": 0.38413692262521865,
+          "recall": [
+            0.4893736017897092,
+            0.3612078977932636,
+            0.3018292682926829
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.4356384803061837,
+              "gated_ba": 0.42090806694260613
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.38660270950744025,
+              "gated_ba": 0.3671339709562005
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.383675724341136,
+              "gated_ba": 0.36436872997684916
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.5106263982102908,
+          "established_rest_command_occupancy": 0.31751054852320665,
+          "false_rest_events": 24.0,
+          "carryover_rest_events": 11.0,
+          "new_rest_events": 13.0,
+          "early_new_rest_events": 4.666666666666667,
+          "established_new_rest_events": 8.333333333333334,
+          "all_rest_events_per_minute": 24.161073825503347,
+          "established_new_rest_events_per_minute": 15.822784810126578,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 1.3333333333333333,
+          "timely_movement_fraction": 0.688888888888889,
+          "correct_command_occupancy": 0.32953929539295385,
+          "interruptions": 10.666666666666666,
+          "wrong_direction_episodes": 6.666666666666667,
+          "wrong_direction_episode_fraction": 0.4444444444444445,
+          "timely_sustained_stop_fraction": 0.11904761904761903,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 11.333333333333334,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.441834451901566,
+            0.40534262485482,
+            0.35873983739837395
+          ],
+          "raw_timely_movement_fraction": 0.7999999999999999,
+          "raw_rest_command_occupancy": 0.5581655480984339,
+          "raw_established_new_rest_events_per_minute": 8.860759493670884,
+          "raw_timely_sustained_stop_fraction": 0.11904761904761903
+        },
+        {
+          "person": 30,
+          "raw_ba": 0.31989070250242296,
+          "pure_raw_ba": 0.4069947951051025,
+          "gated_ba": 0.29416428272624046,
+          "recall": [
+            0.645413870246085,
+            0.08841463414634144,
+            0.148664343786295
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.3383980699826174,
+              "gated_ba": 0.2979415616303814
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.3089781664834865,
+              "gated_ba": 0.30793949598172876
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.3122958710411649,
+              "gated_ba": 0.2766117905666113
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.35458612975391485,
+          "established_rest_command_occupancy": 0.17299578059071727,
+          "false_rest_events": 22.333333333333332,
+          "carryover_rest_events": 6.666666666666667,
+          "new_rest_events": 15.666666666666666,
+          "early_new_rest_events": 9.333333333333334,
+          "established_new_rest_events": 6.333333333333333,
+          "all_rest_events_per_minute": 22.483221476510057,
+          "established_new_rest_events_per_minute": 12.0253164556962,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 5.333333333333333,
+          "timely_movement_fraction": 0.3333333333333333,
+          "correct_command_occupancy": 0.1165311653116531,
+          "interruptions": 7.0,
+          "wrong_direction_episodes": 9.0,
+          "wrong_direction_episode_fraction": 0.6,
+          "timely_sustained_stop_fraction": 0.047619047619047616,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 6.666666666666667,
+          "incoming_movement_stop_successes": 0.6666666666666666,
+          "raw_recall": [
+            0.54082774049217,
+            0.16565040650406504,
+            0.25319396051103366
+          ],
+          "raw_timely_movement_fraction": 0.5555555555555555,
+          "raw_rest_command_occupancy": 0.45917225950782997,
+          "raw_established_new_rest_events_per_minute": 13.291139240506325,
+          "raw_timely_sustained_stop_fraction": 0.023809523809523808
+        },
+        {
+          "person": 31,
+          "raw_ba": 0.40865842271868097,
+          "pure_raw_ba": 0.5116654069035022,
+          "gated_ba": 0.3863627564847077,
+          "recall": [
+            0.7428571428571429,
+            0.16724738675958187,
+            0.24898373983739838
+          ],
+          "quality": 0.8016528925619836,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.41106271777003484,
+              "gated_ba": 0.3934002869440459
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.4051957368313179,
+              "gated_ba": 0.38344606135136977
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.4097168135546902,
+              "gated_ba": 0.3822419211587074
+            }
+          ],
+          "rest_seconds": 59.50000000000002,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.2571428571428571,
+          "established_rest_command_occupancy": 0.1841269841269841,
+          "false_rest_events": 17.0,
+          "carryover_rest_events": 5.0,
+          "new_rest_events": 12.0,
+          "early_new_rest_events": 5.333333333333333,
+          "established_new_rest_events": 6.666666666666667,
+          "all_rest_events_per_minute": 17.14285714285714,
+          "established_new_rest_events_per_minute": 12.698412698412694,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 4.666666666666667,
+          "timely_movement_fraction": 0.6222222222222222,
+          "correct_command_occupancy": 0.210840108401084,
+          "interruptions": 13.333333333333334,
+          "wrong_direction_episodes": 8.666666666666666,
+          "wrong_direction_episode_fraction": 0.5777777777777778,
+          "timely_sustained_stop_fraction": 0.38095238095238093,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 5.666666666666667,
+          "incoming_movement_stop_successes": 0.6666666666666666,
+          "raw_recall": [
+            0.6963585434173668,
+            0.21254355400696864,
+            0.3170731707317073
+          ],
+          "raw_timely_movement_fraction": 0.8000000000000002,
+          "raw_rest_command_occupancy": 0.3036414565826331,
+          "raw_established_new_rest_events_per_minute": 10.79365079365079,
+          "raw_timely_sustained_stop_fraction": 0.3333333333333333
+        },
+        {
+          "person": 32,
+          "raw_ba": 0.43073056491689043,
+          "pure_raw_ba": 0.5086837765409195,
+          "gated_ba": 0.38961526500510907,
+          "recall": [
+            0.9513661202185792,
+            0.15447154471544713,
+            0.06300813008130081
+          ],
+          "quality": 0.0024489795918367346,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.44755145560823295,
+              "gated_ba": 0.4012028521924564
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.4178295348527256,
+              "gated_ba": 0.40137611622017855
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.4268107042897127,
+              "gated_ba": 0.3662668266026923
+            }
+          ],
+          "rest_seconds": 61.00000000000002,
+          "established_rest_seconds": 32.99999999999999,
+          "rest_command_occupancy": 0.04863387978142075,
+          "established_rest_command_occupancy": 0.0,
+          "false_rest_events": 3.6666666666666665,
+          "carryover_rest_events": 2.3333333333333335,
+          "new_rest_events": 1.3333333333333333,
+          "early_new_rest_events": 1.3333333333333333,
+          "established_new_rest_events": 0.0,
+          "all_rest_events_per_minute": 3.6065573770491794,
+          "established_new_rest_events_per_minute": 0.0,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 8.0,
+          "timely_movement_fraction": 0.4222222222222222,
+          "correct_command_occupancy": 0.10569105691056908,
+          "interruptions": 7.0,
+          "wrong_direction_episodes": 2.6666666666666665,
+          "wrong_direction_episode_fraction": 0.17777777777777778,
+          "timely_sustained_stop_fraction": 0.8571428571428572,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 2.6666666666666665,
+          "incoming_movement_stop_successes": 2.0,
+          "raw_recall": [
+            0.8967213114754098,
+            0.25319396051103366,
+            0.1422764227642276
+          ],
+          "raw_timely_movement_fraction": 0.6888888888888888,
+          "raw_rest_command_occupancy": 0.10327868852459016,
+          "raw_established_new_rest_events_per_minute": 2.4242424242424248,
+          "raw_timely_sustained_stop_fraction": 0.6666666666666666
+        },
+        {
+          "person": 33,
+          "raw_ba": 0.4437003256587187,
+          "pure_raw_ba": 0.6183610481229529,
+          "gated_ba": 0.4211866047231901,
+          "recall": [
+            0.5619047619047618,
+            0.3855981416957026,
+            0.31605691056910573
+          ],
+          "quality": 0.30247933884297523,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.4431030948964952,
+              "gated_ba": 0.4231963517114163
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.4556995969119355,
+              "gated_ba": 0.4369952859192458
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.43229828516772556,
+              "gated_ba": 0.4033681765389083
+            }
+          ],
+          "rest_seconds": 59.50000000000002,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.4380952380952381,
+          "established_rest_command_occupancy": 0.3724867724867724,
+          "false_rest_events": 21.333333333333332,
+          "carryover_rest_events": 10.0,
+          "new_rest_events": 11.333333333333334,
+          "early_new_rest_events": 4.666666666666667,
+          "established_new_rest_events": 6.666666666666667,
+          "all_rest_events_per_minute": 21.5126050420168,
+          "established_new_rest_events_per_minute": 12.698412698412694,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 2.0,
+          "timely_movement_fraction": 0.7777777777777777,
+          "correct_command_occupancy": 0.3485094850948509,
+          "interruptions": 5.0,
+          "wrong_direction_episodes": 3.0,
+          "wrong_direction_episode_fraction": 0.20000000000000004,
+          "timely_sustained_stop_fraction": 0.09523809523809523,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 10.333333333333334,
+          "incoming_movement_stop_successes": 0.3333333333333333,
+          "raw_recall": [
+            0.5411764705882353,
+            0.40069686411149824,
+            0.38922764227642276
+          ],
+          "raw_timely_movement_fraction": 0.8444444444444444,
+          "raw_rest_command_occupancy": 0.4588235294117647,
+          "raw_established_new_rest_events_per_minute": 12.698412698412694,
+          "raw_timely_sustained_stop_fraction": 0.09523809523809523
+        },
+        {
+          "person": 34,
+          "raw_ba": 0.4454880513192734,
+          "pure_raw_ba": 0.6293809808552475,
+          "gated_ba": 0.42632185880266243,
+          "recall": [
+            0.5329977628635346,
+            0.30662020905923343,
+            0.43934760448521915
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.431384136204517,
+              "gated_ba": 0.41938993556287035
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.44422966156091137,
+              "gated_ba": 0.4298612581594075
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.4608503561923918,
+              "gated_ba": 0.42971438268570933
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.4670022371364652,
+          "established_rest_command_occupancy": 0.32489451476793246,
+          "false_rest_events": 22.666666666666668,
+          "carryover_rest_events": 9.333333333333334,
+          "new_rest_events": 13.333333333333334,
+          "early_new_rest_events": 6.666666666666667,
+          "established_new_rest_events": 6.666666666666667,
+          "all_rest_events_per_minute": 22.818791946308718,
+          "established_new_rest_events_per_minute": 12.658227848101262,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 1.0,
+          "timely_movement_fraction": 0.7777777777777777,
+          "correct_command_occupancy": 0.3773072747014115,
+          "interruptions": 9.0,
+          "wrong_direction_episodes": 7.0,
+          "wrong_direction_episode_fraction": 0.4666666666666666,
+          "timely_sustained_stop_fraction": 0.19047619047619047,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 10.666666666666666,
+          "incoming_movement_stop_successes": 2.0,
+          "raw_recall": [
+            0.4686800894854586,
+            0.37746806039488967,
+            0.49031600407747195
+          ],
+          "raw_timely_movement_fraction": 0.888888888888889,
+          "raw_rest_command_occupancy": 0.5313199105145413,
+          "raw_established_new_rest_events_per_minute": 6.962025316455694,
+          "raw_timely_sustained_stop_fraction": 0.21428571428571427
+        },
+        {
+          "person": 35,
+          "raw_ba": 0.4698833165146639,
+          "pure_raw_ba": 0.6303786160929018,
+          "gated_ba": 0.4405471144875383,
+          "recall": [
+            0.42021857923497263,
+            0.3821138211382114,
+            0.5193089430894309
+          ],
+          "quality": 0.7110204081632653,
+          "seeds": [
+            {
+              "seed": 101,
+              "raw_ba": 0.4657974905275985,
+              "gated_ba": 0.43369080939052945
+            },
+            {
+              "seed": 202,
+              "raw_ba": 0.4702918832467013,
+              "gated_ba": 0.4462043753927001
+            },
+            {
+              "seed": 303,
+              "raw_ba": 0.4735605757696921,
+              "gated_ba": 0.4417461586793854
+            }
+          ],
+          "rest_seconds": 61.00000000000002,
+          "established_rest_seconds": 32.99999999999999,
+          "rest_command_occupancy": 0.5797814207650273,
+          "established_rest_command_occupancy": 0.41616161616161634,
+          "false_rest_events": 23.0,
+          "carryover_rest_events": 10.0,
+          "new_rest_events": 13.0,
+          "early_new_rest_events": 6.333333333333333,
+          "established_new_rest_events": 6.666666666666667,
+          "all_rest_events_per_minute": 22.622950819672127,
+          "established_new_rest_events_per_minute": 12.121212121212125,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 2.6666666666666665,
+          "timely_movement_fraction": 0.8000000000000002,
+          "correct_command_occupancy": 0.45528455284552843,
+          "interruptions": 12.333333333333334,
+          "wrong_direction_episodes": 6.666666666666667,
+          "wrong_direction_episode_fraction": 0.4444444444444445,
+          "timely_sustained_stop_fraction": 0.0,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 10.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.3595628415300547,
+            0.4738675958188154,
+            0.5762195121951219
+          ],
+          "raw_timely_movement_fraction": 0.9333333333333332,
+          "raw_rest_command_occupancy": 0.6404371584699452,
+          "raw_established_new_rest_events_per_minute": 9.090909090909093,
+          "raw_timely_sustained_stop_fraction": 0.0
+        }
+      ],
+      "total_rest_seconds": 479.3000000000002,
+      "total_established_rest_seconds": 255.30000000000004,
+      "total_false_rest_events": 159.33333333333334,
+      "total_carryover_rest_events": 59.666666666666664,
+      "total_new_rest_events": 99.66666666666667,
+      "total_early_new_rest_events": 49.0,
+      "total_established_new_rest_events": 50.66666666666667,
+      "total_movement_episodes": 120.0,
+      "total_missed_movement_episodes": 30.0,
+      "total_wrong_direction_episodes": 55.0,
+      "total_interruptions": 75.0,
+      "total_eligible_stop_episodes": 112.0,
+      "total_incoming_movement_stop_episodes": 64.0,
+      "total_incoming_movement_stop_successes": 6.333333333333333,
+      "incoming_movement_stop_success_fraction": 0.09895833333333333,
+      "pooled_established_rate": 11.907559733646691,
+      "established_rate_person_bootstrap95": [
+        8.015259937544656,
+        14.744351961950056
+      ],
+      "zero_event_one_sided95_upper_per_minute": null,
+      "descriptive_pooled_responder_delay_median": 1.9,
+      "descriptive_pooled_responder_delay_p95": 3.754999999999998
+    },
+    "lda_one_run": {
+      "raw_ba": 0.4019426619402412,
+      "pure_raw_ba": 0.5004954458829823,
+      "gated_ba": 0.39562617150516255,
+      "quality": 0.6022002023950076,
+      "rest_seconds": 59.91250000000001,
+      "established_rest_seconds": 31.912500000000005,
+      "rest_command_occupancy": 0.3765884643548254,
+      "established_rest_command_occupancy": 0.24504196576981385,
+      "false_rest_events": 22.125,
+      "carryover_rest_events": 8.0,
+      "new_rest_events": 14.125,
+      "early_new_rest_events": 7.625,
+      "established_new_rest_events": 6.5,
+      "all_rest_events_per_minute": 22.193832973832063,
+      "established_new_rest_events_per_minute": 12.24984930681133,
+      "movement_episodes": 15.0,
+      "missed_movement_episodes": 3.375,
+      "timely_movement_fraction": 0.65,
+      "correct_command_occupancy": 0.28118164243531685,
+      "interruptions": 14.125,
+      "wrong_direction_episodes": 8.0,
+      "wrong_direction_episode_fraction": 0.5333333333333333,
+      "timely_sustained_stop_fraction": 0.24107142857142855,
+      "eligible_stop_episodes": 14.0,
+      "incoming_movement_stop_episodes": 8.625,
+      "incoming_movement_stop_successes": 0.5,
+      "raw_timely_movement_fraction": 0.6833333333333333,
+      "raw_rest_command_occupancy": 0.3770251878944998,
+      "raw_established_new_rest_events_per_minute": 14.160912926735708,
+      "raw_timely_sustained_stop_fraction": 0.24107142857142855,
+      "recall": [
+        0.6234115356451746,
+        0.29605836236933797,
+        0.267408616500975
+      ],
+      "raw_recall": [
+        0.6229748121055002,
+        0.3076001742160279,
+        0.2752529994991955
+      ],
+      "participants": [
+        {
+          "person": 28,
+          "raw_ba": 0.30762451321992207,
+          "pure_raw_ba": 0.392687074829932,
+          "gated_ba": 0.30119560019129604,
+          "recall": [
+            0.492436974789916,
+            0.06968641114982578,
+            0.34146341463414637
+          ],
+          "quality": 0.0,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.30762451321992207,
+              "gated_ba": 0.30119560019129604
+            }
+          ],
+          "rest_seconds": 59.500000000000014,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.507563025210084,
+          "established_rest_command_occupancy": 0.3587301587301587,
+          "false_rest_events": 21.0,
+          "carryover_rest_events": 9.0,
+          "new_rest_events": 12.0,
+          "early_new_rest_events": 6.0,
+          "established_new_rest_events": 6.0,
+          "all_rest_events_per_minute": 21.17647058823529,
+          "established_new_rest_events_per_minute": 11.428571428571425,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 3.0,
+          "timely_movement_fraction": 0.6666666666666666,
+          "correct_command_occupancy": 0.21463414634146338,
+          "interruptions": 14.0,
+          "wrong_direction_episodes": 14.0,
+          "wrong_direction_episode_fraction": 0.9333333333333333,
+          "timely_sustained_stop_fraction": 0.07142857142857142,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 9.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.4890756302521008,
+            0.08013937282229965,
+            0.35365853658536583
+          ],
+          "raw_timely_movement_fraction": 0.6666666666666666,
+          "raw_rest_command_occupancy": 0.5109243697478991,
+          "raw_established_new_rest_events_per_minute": 15.238095238095234,
+          "raw_timely_sustained_stop_fraction": 0.14285714285714285
+        },
+        {
+          "person": 29,
+          "raw_ba": 0.521117360023073,
+          "pure_raw_ba": 0.747858003961078,
+          "gated_ba": 0.5078465417923594,
+          "recall": [
+            0.5335570469798657,
+            0.6027874564459931,
+            0.3871951219512195
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.521117360023073,
+              "gated_ba": 0.5078465417923594
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.46644295302013417,
+          "established_rest_command_occupancy": 0.23734177215189872,
+          "false_rest_events": 24.0,
+          "carryover_rest_events": 13.0,
+          "new_rest_events": 11.0,
+          "early_new_rest_events": 5.0,
+          "established_new_rest_events": 6.0,
+          "all_rest_events_per_minute": 24.16107382550335,
+          "established_new_rest_events_per_minute": 11.392405063291136,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 0.0,
+          "timely_movement_fraction": 0.9333333333333333,
+          "correct_command_occupancy": 0.4878048780487805,
+          "interruptions": 17.0,
+          "wrong_direction_episodes": 7.0,
+          "wrong_direction_episode_fraction": 0.4666666666666667,
+          "timely_sustained_stop_fraction": 0.14285714285714285,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 13.0,
+          "incoming_movement_stop_successes": 1.0,
+          "raw_recall": [
+            0.540268456375839,
+            0.6236933797909407,
+            0.39939024390243905
+          ],
+          "raw_timely_movement_fraction": 1.0,
+          "raw_rest_command_occupancy": 0.45973154362416097,
+          "raw_established_new_rest_events_per_minute": 17.088607594936704,
+          "raw_timely_sustained_stop_fraction": 0.14285714285714285
+        },
+        {
+          "person": 30,
+          "raw_ba": 0.33881509716343566,
+          "pure_raw_ba": 0.40237951720772697,
+          "gated_ba": 0.3284264434207142,
+          "recall": [
+            0.6795302013422819,
+            0.17682926829268292,
+            0.1289198606271777
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.33881509716343566,
+              "gated_ba": 0.3284264434207142
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.3204697986577181,
+          "established_rest_command_occupancy": 0.17721518987341772,
+          "false_rest_events": 23.0,
+          "carryover_rest_events": 8.0,
+          "new_rest_events": 15.0,
+          "early_new_rest_events": 9.0,
+          "established_new_rest_events": 6.0,
+          "all_rest_events_per_minute": 23.154362416107375,
+          "established_new_rest_events_per_minute": 11.392405063291136,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 7.0,
+          "timely_movement_fraction": 0.4,
+          "correct_command_occupancy": 0.15447154471544713,
+          "interruptions": 10.0,
+          "wrong_direction_episodes": 8.0,
+          "wrong_direction_episode_fraction": 0.5333333333333333,
+          "timely_sustained_stop_fraction": 0.14285714285714285,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 8.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.6845637583892618,
+            0.18902439024390244,
+            0.14285714285714285
+          ],
+          "raw_timely_movement_fraction": 0.4,
+          "raw_rest_command_occupancy": 0.31543624161073824,
+          "raw_established_new_rest_events_per_minute": 11.392405063291136,
+          "raw_timely_sustained_stop_fraction": 0.14285714285714285
+        },
+        {
+          "person": 31,
+          "raw_ba": 0.4711740793878527,
+          "pure_raw_ba": 0.5053099017384731,
+          "gated_ba": 0.4773365443738471,
+          "recall": [
+            0.6084033613445378,
+            0.39372822299651566,
+            0.4298780487804878
+          ],
+          "quality": 0.8016528925619835,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.4711740793878527,
+              "gated_ba": 0.4773365443738471
+            }
+          ],
+          "rest_seconds": 59.500000000000014,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.39159663865546224,
+          "established_rest_command_occupancy": 0.31746031746031733,
+          "false_rest_events": 34.0,
+          "carryover_rest_events": 7.0,
+          "new_rest_events": 27.0,
+          "early_new_rest_events": 13.0,
+          "established_new_rest_events": 14.0,
+          "all_rest_events_per_minute": 34.28571428571428,
+          "established_new_rest_events_per_minute": 26.666666666666657,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 1.0,
+          "timely_movement_fraction": 0.9333333333333333,
+          "correct_command_occupancy": 0.4130081300813008,
+          "interruptions": 17.0,
+          "wrong_direction_episodes": 9.0,
+          "wrong_direction_episode_fraction": 0.6,
+          "timely_sustained_stop_fraction": 0.0,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 7.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.5899159663865546,
+            0.39372822299651566,
+            0.4298780487804878
+          ],
+          "raw_timely_movement_fraction": 0.9333333333333333,
+          "raw_rest_command_occupancy": 0.4100840336134453,
+          "raw_established_new_rest_events_per_minute": 28.571428571428562,
+          "raw_timely_sustained_stop_fraction": 0.0
+        },
+        {
+          "person": 32,
+          "raw_ba": 0.34630671540907443,
+          "pure_raw_ba": 0.36933106575963714,
+          "gated_ba": 0.34187467869994864,
+          "recall": [
+            0.980327868852459,
+            0.04529616724738676,
+            0.0
+          ],
+          "quality": 0.0024489795918367346,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.34630671540907443,
+              "gated_ba": 0.34187467869994864
+            }
+          ],
+          "rest_seconds": 61.000000000000014,
+          "established_rest_seconds": 32.99999999999999,
+          "rest_command_occupancy": 0.019672131147540982,
+          "established_rest_command_occupancy": 0.0,
+          "false_rest_events": 2.0,
+          "carryover_rest_events": 2.0,
+          "new_rest_events": 0.0,
+          "early_new_rest_events": 0.0,
+          "established_new_rest_events": 0.0,
+          "all_rest_events_per_minute": 1.9672131147540979,
+          "established_new_rest_events_per_minute": 0.0,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 13.0,
+          "timely_movement_fraction": 0.0,
+          "correct_command_occupancy": 0.021138211382113817,
+          "interruptions": 0.0,
+          "wrong_direction_episodes": 0.0,
+          "wrong_direction_episode_fraction": 0.0,
+          "timely_sustained_stop_fraction": 1.0,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 2.0,
+          "incoming_movement_stop_successes": 2.0,
+          "raw_recall": [
+            0.9836065573770492,
+            0.05226480836236934,
+            0.003048780487804878
+          ],
+          "raw_timely_movement_fraction": 0.06666666666666667,
+          "raw_rest_command_occupancy": 0.016393442622950817,
+          "raw_established_new_rest_events_per_minute": 0.0,
+          "raw_timely_sustained_stop_fraction": 1.0
+        },
+        {
+          "person": 33,
+          "raw_ba": 0.3857518617202979,
+          "pure_raw_ba": 0.504421768707483,
+          "gated_ba": 0.3751110200177632,
+          "recall": [
+            0.7647058823529411,
+            0.27526132404181186,
+            0.08536585365853659
+          ],
+          "quality": 0.30247933884297523,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.3857518617202979,
+              "gated_ba": 0.3751110200177632
+            }
+          ],
+          "rest_seconds": 59.500000000000014,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.23529411764705876,
+          "established_rest_command_occupancy": 0.11111111111111109,
+          "false_rest_events": 19.0,
+          "carryover_rest_events": 6.0,
+          "new_rest_events": 13.0,
+          "early_new_rest_events": 8.0,
+          "established_new_rest_events": 5.0,
+          "all_rest_events_per_minute": 19.159663865546214,
+          "established_new_rest_events_per_minute": 9.52380952380952,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 3.0,
+          "timely_movement_fraction": 0.4,
+          "correct_command_occupancy": 0.17398373983739834,
+          "interruptions": 6.0,
+          "wrong_direction_episodes": 6.0,
+          "wrong_direction_episode_fraction": 0.4,
+          "timely_sustained_stop_fraction": 0.35714285714285715,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 9.0,
+          "incoming_movement_stop_successes": 1.0,
+          "raw_recall": [
+            0.773109243697479,
+            0.2926829268292683,
+            0.09146341463414634
+          ],
+          "raw_timely_movement_fraction": 0.4666666666666667,
+          "raw_rest_command_occupancy": 0.22689075630252095,
+          "raw_established_new_rest_events_per_minute": 9.52380952380952,
+          "raw_timely_sustained_stop_fraction": 0.2857142857142857
+        },
+        {
+          "person": 34,
+          "raw_ba": 0.4518969057415116,
+          "pure_raw_ba": 0.6298375005779365,
+          "gated_ba": 0.4500565702394557,
+          "recall": [
+            0.5201342281879194,
+            0.4355400696864111,
+            0.3944954128440367
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.4518969057415116,
+              "gated_ba": 0.4500565702394557
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.4798657718120804,
+          "established_rest_command_occupancy": 0.3069620253164556,
+          "false_rest_events": 23.0,
+          "carryover_rest_events": 9.0,
+          "new_rest_events": 14.0,
+          "early_new_rest_events": 10.0,
+          "established_new_rest_events": 4.0,
+          "all_rest_events_per_minute": 23.154362416107375,
+          "established_new_rest_events_per_minute": 7.594936708860757,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 0.0,
+          "timely_movement_fraction": 0.9333333333333333,
+          "correct_command_occupancy": 0.41368078175895767,
+          "interruptions": 24.0,
+          "wrong_direction_episodes": 7.0,
+          "wrong_direction_episode_fraction": 0.4666666666666667,
+          "timely_sustained_stop_fraction": 0.14285714285714285,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 9.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.5134228187919463,
+            0.4355400696864111,
+            0.40672782874617736
+          ],
+          "raw_timely_movement_fraction": 0.9333333333333333,
+          "raw_rest_command_occupancy": 0.4865771812080536,
+          "raw_established_new_rest_events_per_minute": 13.291139240506325,
+          "raw_timely_sustained_stop_fraction": 0.14285714285714285
+        },
+        {
+          "person": 35,
+          "raw_ba": 0.392854762856762,
+          "pure_raw_ba": 0.4521387342815914,
+          "gated_ba": 0.3831619733059157,
+          "recall": [
+            0.4081967213114754,
+            0.3693379790940767,
+            0.3719512195121951
+          ],
+          "quality": 0.7110204081632653,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.392854762856762,
+              "gated_ba": 0.3831619733059157
+            }
+          ],
+          "rest_seconds": 61.000000000000014,
+          "established_rest_seconds": 32.99999999999999,
+          "rest_command_occupancy": 0.5918032786885243,
+          "established_rest_command_occupancy": 0.45151515151515154,
+          "false_rest_events": 31.0,
+          "carryover_rest_events": 10.0,
+          "new_rest_events": 21.0,
+          "early_new_rest_events": 10.0,
+          "established_new_rest_events": 11.0,
+          "all_rest_events_per_minute": 30.49180327868852,
+          "established_new_rest_events_per_minute": 20.000000000000004,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 0.0,
+          "timely_movement_fraction": 0.9333333333333333,
+          "correct_command_occupancy": 0.37073170731707317,
+          "interruptions": 25.0,
+          "wrong_direction_episodes": 13.0,
+          "wrong_direction_episode_fraction": 0.8666666666666667,
+          "timely_sustained_stop_fraction": 0.07142857142857142,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 12.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.4098360655737705,
+            0.39372822299651566,
+            0.375
+          ],
+          "raw_timely_movement_fraction": 1.0,
+          "raw_rest_command_occupancy": 0.5901639344262296,
+          "raw_established_new_rest_events_per_minute": 18.181818181818187,
+          "raw_timely_sustained_stop_fraction": 0.07142857142857142
+        }
+      ],
+      "total_rest_seconds": 479.3000000000001,
+      "total_established_rest_seconds": 255.30000000000004,
+      "total_false_rest_events": 177.0,
+      "total_carryover_rest_events": 64.0,
+      "total_new_rest_events": 113.0,
+      "total_early_new_rest_events": 61.0,
+      "total_established_new_rest_events": 52.0,
+      "total_movement_episodes": 120.0,
+      "total_missed_movement_episodes": 27.0,
+      "total_wrong_direction_episodes": 64.0,
+      "total_interruptions": 113.0,
+      "total_eligible_stop_episodes": 112.0,
+      "total_incoming_movement_stop_episodes": 69.0,
+      "total_incoming_movement_stop_successes": 4.0,
+      "incoming_movement_stop_success_fraction": 0.057971014492753624,
+      "pooled_established_rate": 12.220916568742654,
+      "established_rate_person_bootstrap95": [
+        7.242990654205607,
+        17.507886435331226
+      ],
+      "zero_event_one_sided95_upper_per_minute": null,
+      "descriptive_pooled_responder_delay_median": 1.6,
+      "descriptive_pooled_responder_delay_p95": 3.7399999999999993
+    },
+    "lda_two_runs": {
+      "raw_ba": 0.42228097208722426,
+      "pure_raw_ba": 0.5576137434254496,
+      "gated_ba": 0.41169611804685047,
+      "quality": 0.6022002023950076,
+      "rest_seconds": 59.91250000000001,
+      "established_rest_seconds": 31.912500000000005,
+      "rest_command_occupancy": 0.4472382756051039,
+      "established_rest_command_occupancy": 0.2764592123769339,
+      "false_rest_events": 26.75,
+      "carryover_rest_events": 9.25,
+      "new_rest_events": 17.5,
+      "early_new_rest_events": 9.0,
+      "established_new_rest_events": 8.5,
+      "all_rest_events_per_minute": 26.820853492678836,
+      "established_new_rest_events_per_minute": 16.04252287796591,
+      "movement_episodes": 15.0,
+      "missed_movement_episodes": 2.625,
+      "timely_movement_fraction": 0.7833333333333333,
+      "correct_command_occupancy": 0.34113900585259926,
+      "interruptions": 17.375,
+      "wrong_direction_episodes": 8.625,
+      "wrong_direction_episode_fraction": 0.575,
+      "timely_sustained_stop_fraction": 0.16964285714285715,
+      "eligible_stop_episodes": 14.0,
+      "incoming_movement_stop_episodes": 9.75,
+      "incoming_movement_stop_successes": 0.75,
+      "raw_timely_movement_fraction": 0.8083333333333333,
+      "raw_rest_command_occupancy": 0.44559857885281956,
+      "raw_established_new_rest_events_per_minute": 16.043276343909252,
+      "raw_timely_sustained_stop_fraction": 0.17857142857142855,
+      "recall": [
+        0.552761724394896,
+        0.34189895470383275,
+        0.34042767504182253
+      ],
+      "raw_recall": [
+        0.5544014211471804,
+        0.35665287456445993,
+        0.3557886205500325
+      ],
+      "participants": [
+        {
+          "person": 28,
+          "raw_ba": 0.3181116348978616,
+          "pure_raw_ba": 0.4154195011337869,
+          "gated_ba": 0.30776286124205776,
+          "recall": [
+            0.44201680672268906,
+            0.06968641114982578,
+            0.4115853658536585
+          ],
+          "quality": 0.0,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.3181116348978616,
+              "gated_ba": 0.30776286124205776
+            }
+          ],
+          "rest_seconds": 59.500000000000014,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.5579831932773108,
+          "established_rest_command_occupancy": 0.4031746031746031,
+          "false_rest_events": 27.0,
+          "carryover_rest_events": 8.0,
+          "new_rest_events": 19.0,
+          "early_new_rest_events": 11.0,
+          "established_new_rest_events": 8.0,
+          "all_rest_events_per_minute": 27.226890756302513,
+          "established_new_rest_events_per_minute": 15.238095238095234,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 5.0,
+          "timely_movement_fraction": 0.6666666666666666,
+          "correct_command_occupancy": 0.25203252032520324,
+          "interruptions": 16.0,
+          "wrong_direction_episodes": 12.0,
+          "wrong_direction_episode_fraction": 0.8,
+          "timely_sustained_stop_fraction": 0.0,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 9.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.43865546218487395,
+            0.07665505226480836,
+            0.43902439024390244
+          ],
+          "raw_timely_movement_fraction": 0.6666666666666666,
+          "raw_rest_command_occupancy": 0.561344537815126,
+          "raw_established_new_rest_events_per_minute": 13.333333333333329,
+          "raw_timely_sustained_stop_fraction": 0.07142857142857142
+        },
+        {
+          "person": 29,
+          "raw_ba": 0.5002523599061494,
+          "pure_raw_ba": 0.7504556674990671,
+          "gated_ba": 0.48702441362860416,
+          "recall": [
+            0.4815436241610738,
+            0.6655052264808362,
+            0.31402439024390244
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.5002523599061494,
+              "gated_ba": 0.48702441362860416
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.5184563758389261,
+          "established_rest_command_occupancy": 0.24050632911392403,
+          "false_rest_events": 27.0,
+          "carryover_rest_events": 13.0,
+          "new_rest_events": 14.0,
+          "early_new_rest_events": 5.0,
+          "established_new_rest_events": 9.0,
+          "all_rest_events_per_minute": 27.181208053691268,
+          "established_new_rest_events_per_minute": 17.088607594936704,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 2.0,
+          "timely_movement_fraction": 0.8,
+          "correct_command_occupancy": 0.47804878048780486,
+          "interruptions": 12.0,
+          "wrong_direction_episodes": 7.0,
+          "wrong_direction_episode_fraction": 0.4666666666666667,
+          "timely_sustained_stop_fraction": 0.07142857142857142,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 13.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.49161073825503354,
+            0.6829268292682927,
+            0.32621951219512196
+          ],
+          "raw_timely_movement_fraction": 0.8,
+          "raw_rest_command_occupancy": 0.5083892617449663,
+          "raw_established_new_rest_events_per_minute": 17.088607594936704,
+          "raw_timely_sustained_stop_fraction": 0.07142857142857142
+        },
+        {
+          "person": 30,
+          "raw_ba": 0.3188007155718729,
+          "pure_raw_ba": 0.4117870777002784,
+          "gated_ba": 0.3101279143184528,
+          "recall": [
+            0.5436241610738255,
+            0.1951219512195122,
+            0.1916376306620209
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.3188007155718729,
+              "gated_ba": 0.3101279143184528
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.45637583892617445,
+          "established_rest_command_occupancy": 0.2784810126582278,
+          "false_rest_events": 36.0,
+          "carryover_rest_events": 8.0,
+          "new_rest_events": 28.0,
+          "early_new_rest_events": 18.0,
+          "established_new_rest_events": 10.0,
+          "all_rest_events_per_minute": 36.24161073825503,
+          "established_new_rest_events_per_minute": 18.987341772151893,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 3.0,
+          "timely_movement_fraction": 0.6,
+          "correct_command_occupancy": 0.19349593495934958,
+          "interruptions": 16.0,
+          "wrong_direction_episodes": 11.0,
+          "wrong_direction_episode_fraction": 0.7333333333333333,
+          "timely_sustained_stop_fraction": 0.07142857142857142,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 8.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.535234899328859,
+            0.2225609756097561,
+            0.1986062717770035
+          ],
+          "raw_timely_movement_fraction": 0.6666666666666666,
+          "raw_rest_command_occupancy": 0.4647651006711409,
+          "raw_established_new_rest_events_per_minute": 18.987341772151893,
+          "raw_timely_sustained_stop_fraction": 0.07142857142857142
+        },
+        {
+          "person": 31,
+          "raw_ba": 0.4413968026234884,
+          "pure_raw_ba": 0.5380007558578987,
+          "gated_ba": 0.4312137049941928,
+          "recall": [
+            0.6285714285714286,
+            0.3205574912891986,
+            0.3445121951219512
+          ],
+          "quality": 0.8016528925619835,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.4413968026234884,
+              "gated_ba": 0.4312137049941928
+            }
+          ],
+          "rest_seconds": 59.500000000000014,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.37142857142857144,
+          "established_rest_command_occupancy": 0.1999999999999999,
+          "false_rest_events": 30.0,
+          "carryover_rest_events": 9.0,
+          "new_rest_events": 21.0,
+          "early_new_rest_events": 8.0,
+          "established_new_rest_events": 13.0,
+          "all_rest_events_per_minute": 30.252100840336126,
+          "established_new_rest_events_per_minute": 24.761904761904752,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 1.0,
+          "timely_movement_fraction": 0.9333333333333333,
+          "correct_command_occupancy": 0.3333333333333333,
+          "interruptions": 20.0,
+          "wrong_direction_episodes": 10.0,
+          "wrong_direction_episode_fraction": 0.6666666666666666,
+          "timely_sustained_stop_fraction": 0.14285714285714285,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 9.0,
+          "incoming_movement_stop_successes": 1.0,
+          "raw_recall": [
+            0.626890756302521,
+            0.3344947735191638,
+            0.3628048780487805
+          ],
+          "raw_timely_movement_fraction": 1.0,
+          "raw_rest_command_occupancy": 0.373109243697479,
+          "raw_established_new_rest_events_per_minute": 26.666666666666657,
+          "raw_timely_sustained_stop_fraction": 0.14285714285714285
+        },
+        {
+          "person": 32,
+          "raw_ba": 0.40093248414919747,
+          "pure_raw_ba": 0.5,
+          "gated_ba": 0.39315321490451444,
+          "recall": [
+            0.9163934426229509,
+            0.2264808362369338,
+            0.036585365853658534
+          ],
+          "quality": 0.0024489795918367346,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.40093248414919747,
+              "gated_ba": 0.39315321490451444
+            }
+          ],
+          "rest_seconds": 61.000000000000014,
+          "established_rest_seconds": 32.99999999999999,
+          "rest_command_occupancy": 0.08360655737704917,
+          "established_rest_command_occupancy": 0.0,
+          "false_rest_events": 10.0,
+          "carryover_rest_events": 6.0,
+          "new_rest_events": 4.0,
+          "early_new_rest_events": 4.0,
+          "established_new_rest_events": 0.0,
+          "all_rest_events_per_minute": 9.83606557377049,
+          "established_new_rest_events_per_minute": 0.0,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 9.0,
+          "timely_movement_fraction": 0.4,
+          "correct_command_occupancy": 0.1252032520325203,
+          "interruptions": 5.0,
+          "wrong_direction_episodes": 4.0,
+          "wrong_direction_episode_fraction": 0.26666666666666666,
+          "timely_sustained_stop_fraction": 0.7857142857142857,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 6.0,
+          "incoming_movement_stop_successes": 4.0,
+          "raw_recall": [
+            0.9262295081967213,
+            0.23693379790940766,
+            0.039634146341463415
+          ],
+          "raw_timely_movement_fraction": 0.4,
+          "raw_rest_command_occupancy": 0.07377049180327867,
+          "raw_established_new_rest_events_per_minute": 0.0,
+          "raw_timely_sustained_stop_fraction": 0.7857142857142857
+        },
+        {
+          "person": 33,
+          "raw_ba": 0.49857894377263107,
+          "pure_raw_ba": 0.7235638699924415,
+          "gated_ba": 0.4810941449750632,
+          "recall": [
+            0.4907563025210084,
+            0.44947735191637633,
+            0.5030487804878049
+          ],
+          "quality": 0.30247933884297523,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.49857894377263107,
+              "gated_ba": 0.4810941449750632
+            }
+          ],
+          "rest_seconds": 59.500000000000014,
+          "established_rest_seconds": 31.50000000000001,
+          "rest_command_occupancy": 0.5092436974789916,
+          "established_rest_command_occupancy": 0.2857142857142857,
+          "false_rest_events": 30.0,
+          "carryover_rest_events": 11.0,
+          "new_rest_events": 19.0,
+          "early_new_rest_events": 8.0,
+          "established_new_rest_events": 11.0,
+          "all_rest_events_per_minute": 30.252100840336126,
+          "established_new_rest_events_per_minute": 20.952380952380945,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 0.0,
+          "timely_movement_fraction": 1.0,
+          "correct_command_occupancy": 0.47804878048780486,
+          "interruptions": 23.0,
+          "wrong_direction_episodes": 8.0,
+          "wrong_direction_episode_fraction": 0.5333333333333333,
+          "timely_sustained_stop_fraction": 0.07142857142857142,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 13.0,
+          "incoming_movement_stop_successes": 1.0,
+          "raw_recall": [
+            0.49747899159663866,
+            0.4738675958188153,
+            0.524390243902439
+          ],
+          "raw_timely_movement_fraction": 1.0,
+          "raw_rest_command_occupancy": 0.5025210084033613,
+          "raw_established_new_rest_events_per_minute": 22.85714285714285,
+          "raw_timely_sustained_stop_fraction": 0.07142857142857142
+        },
+        {
+          "person": 34,
+          "raw_ba": 0.46007420936049326,
+          "pure_raw_ba": 0.6433487111714743,
+          "gated_ba": 0.45173432127857915,
+          "recall": [
+            0.5503355704697986,
+            0.3797909407665505,
+            0.42507645259938837
+          ],
+          "quality": 1.0,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.46007420936049326,
+              "gated_ba": 0.45173432127857915
+            }
+          ],
+          "rest_seconds": 59.600000000000016,
+          "established_rest_seconds": 31.60000000000001,
+          "rest_command_occupancy": 0.44966442953020125,
+          "established_rest_command_occupancy": 0.3037974683544304,
+          "false_rest_events": 20.0,
+          "carryover_rest_events": 7.0,
+          "new_rest_events": 13.0,
+          "early_new_rest_events": 8.0,
+          "established_new_rest_events": 5.0,
+          "all_rest_events_per_minute": 20.134228187919458,
+          "established_new_rest_events_per_minute": 9.493670886075947,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 1.0,
+          "timely_movement_fraction": 0.8666666666666667,
+          "correct_command_occupancy": 0.40390879478827363,
+          "interruptions": 18.0,
+          "wrong_direction_episodes": 4.0,
+          "wrong_direction_episode_fraction": 0.26666666666666666,
+          "timely_sustained_stop_fraction": 0.21428571428571427,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 8.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.5469798657718121,
+            0.3867595818815331,
+            0.44648318042813456
+          ],
+          "raw_timely_movement_fraction": 0.9333333333333333,
+          "raw_rest_command_occupancy": 0.4530201342281878,
+          "raw_established_new_rest_events_per_minute": 7.594936708860757,
+          "raw_timely_sustained_stop_fraction": 0.21428571428571427
+        },
+        {
+          "person": 35,
+          "raw_ba": 0.4401006264161002,
+          "pure_raw_ba": 0.4783343640486497,
+          "gated_ba": 0.43145836903333906,
+          "recall": [
+            0.36885245901639346,
+            0.42857142857142855,
+            0.4969512195121951
+          ],
+          "quality": 0.7110204081632653,
+          "seeds": [
+            {
+              "seed": 0,
+              "raw_ba": 0.4401006264161002,
+              "gated_ba": 0.43145836903333906
+            }
+          ],
+          "rest_seconds": 61.000000000000014,
+          "established_rest_seconds": 32.99999999999999,
+          "rest_command_occupancy": 0.6311475409836064,
+          "established_rest_command_occupancy": 0.5000000000000002,
+          "false_rest_events": 34.0,
+          "carryover_rest_events": 12.0,
+          "new_rest_events": 22.0,
+          "early_new_rest_events": 10.0,
+          "established_new_rest_events": 12.0,
+          "all_rest_events_per_minute": 33.44262295081966,
+          "established_new_rest_events_per_minute": 21.818181818181824,
+          "movement_episodes": 15.0,
+          "missed_movement_episodes": 0.0,
+          "timely_movement_fraction": 1.0,
+          "correct_command_occupancy": 0.465040650406504,
+          "interruptions": 29.0,
+          "wrong_direction_episodes": 13.0,
+          "wrong_direction_episode_fraction": 0.8666666666666667,
+          "timely_sustained_stop_fraction": 0.0,
+          "eligible_stop_episodes": 14.0,
+          "incoming_movement_stop_episodes": 12.0,
+          "incoming_movement_stop_successes": 0.0,
+          "raw_recall": [
+            0.3721311475409836,
+            0.43902439024390244,
+            0.5091463414634146
+          ],
+          "raw_timely_movement_fraction": 1.0,
+          "raw_rest_command_occupancy": 0.6278688524590164,
+          "raw_established_new_rest_events_per_minute": 21.818181818181824,
+          "raw_timely_sustained_stop_fraction": 0.0
+        }
+      ],
+      "total_rest_seconds": 479.3000000000001,
+      "total_established_rest_seconds": 255.30000000000004,
+      "total_false_rest_events": 214.0,
+      "total_carryover_rest_events": 74.0,
+      "total_new_rest_events": 140.0,
+      "total_early_new_rest_events": 72.0,
+      "total_established_new_rest_events": 68.0,
+      "total_movement_episodes": 120.0,
+      "total_missed_movement_episodes": 21.0,
+      "total_wrong_direction_episodes": 69.0,
+      "total_interruptions": 139.0,
+      "total_eligible_stop_episodes": 112.0,
+      "total_incoming_movement_stop_episodes": 78.0,
+      "total_incoming_movement_stop_successes": 6.0,
+      "incoming_movement_stop_success_fraction": 0.07692307692307693,
+      "pooled_established_rate": 15.98119858989424,
+      "established_rate_person_bootstrap95": [
+        10.220673635307783,
+        20.697765582124653
+      ],
+      "zero_event_one_sided95_upper_per_minute": null,
+      "descriptive_pooled_responder_delay_median": 1.4,
+      "descriptive_pooled_responder_delay_p95": 3.0299999999999985
+    }
+  },
+  "paired_cnn_two_minus_one": {
+    "gated_ba": {
+      "metric": "gated_ba",
+      "subjects": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "differences": [
+        -0.016178747921932968,
+        -0.01041106408187753,
+        0.0128157909095869,
+        -0.005635831568399696,
+        0.029713352754136446,
+        0.011482316503837242,
+        0.0754942775457702,
+        0.01813369890139177
+      ],
+      "mean": 0.014426724130314046,
+      "ci95": [
+        -0.002081164784272675,
+        0.03515457031397734
+      ]
+    },
+    "raw_ba": {
+      "metric": "raw_ba",
+      "subjects": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "differences": [
+        -0.014935893056409522,
+        0.0003887706662301649,
+        0.03753277106117181,
+        0.015302543781740341,
+        0.0402776984444318,
+        0.000909794812233744,
+        0.09410301746957989,
+        0.03553515101895749
+      ],
+      "mean": 0.026139231774741964,
+      "ci95": [
+        0.0055395838785034165,
+        0.049922048630951975
+      ]
+    },
+    "pure_raw_ba": {
+      "metric": "pure_raw_ba",
+      "subjects": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "differences": [
+        -0.01610607205845299,
+        0.05763655673239754,
+        0.09004635609518069,
+        -0.011753590325018881,
+        0.06679035250463833,
+        -0.026568405139833717,
+        0.10598479266387573,
+        0.05890709819281248
+      ],
+      "mean": 0.040617136083199896,
+      "ci95": [
+        0.006759900511690019,
+        0.07320352209413372
+      ]
+    },
+    "timely_movement_fraction": {
+      "metric": "timely_movement_fraction",
+      "subjects": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "differences": [
+        -0.11111111111111116,
+        -0.06666666666666654,
+        -0.2,
+        -0.0888888888888889,
+        0.26666666666666666,
+        0.0444444444444444,
+        0.11111111111111105,
+        -0.022222222222222143
+      ],
+      "mean": -0.008333333333333331,
+      "ci95": [
+        -0.09444444444444441,
+        0.09166666666666667
+      ]
+    },
+    "rest_command_occupancy": {
+      "metric": "rest_command_occupancy",
+      "subjects": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "differences": [
+        -0.036974789915966366,
+        -0.01565995525727082,
+        -0.053691275167785324,
+        -0.13277310924369745,
+        0.03934426229508196,
+        0.10028011204481796,
+        -0.030760626398210367,
+        -0.07704918032786878
+      ],
+      "mean": -0.0259105702463624,
+      "ci95": [
+        -0.06928652982812665,
+        0.02094928135188503
+      ]
+    },
+    "established_new_rest_events_per_minute": {
+      "metric": "established_new_rest_events_per_minute",
+      "subjects": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "differences": [
+        -3.80952380952381,
+        3.1645569620253156,
+        -7.594936708860757,
+        0.6349206349206362,
+        0.0,
+        2.5396825396825378,
+        0.0,
+        -8.484848484848484
+      ],
+      "mean": -1.6937686083255703,
+      "ci95": [
+        -4.7328329634500514,
+        1.0292470363672896
+      ]
+    },
+    "wrong_direction_episode_fraction": {
+      "metric": "wrong_direction_episode_fraction",
+      "subjects": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "differences": [
+        0.06666666666666676,
+        -0.04444444444444445,
+        -0.0888888888888888,
+        -0.0444444444444444,
+        0.13333333333333333,
+        0.11111111111111115,
+        -0.02222222222222231,
+        -0.0666666666666666
+      ],
+      "mean": 0.005555555555555584,
+      "ci95": [
+        -0.047222222222222165,
+        0.06111111111111115
+      ]
+    },
+    "timely_sustained_stop_fraction": {
+      "metric": "timely_sustained_stop_fraction",
+      "subjects": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "differences": [
+        0.07142857142857142,
+        0.0,
+        0.023809523809523808,
+        0.11904761904761901,
+        -0.1428571428571428,
+        -0.2619047619047619,
+        0.023809523809523808,
+        0.0
+      ],
+      "mean": -0.020833333333333336,
+      "ci95": [
+        -0.10714285714285714,
+        0.047619047619047616
+      ]
+    }
+  },
+  "joint": {
+    "passed": false,
+    "checks": {
+      "gain_at_least_5pp": false,
+      "positive_paired_lower_bound": false,
+      "movement_class_recalls_at_least_70": false,
+      "timely_movement_at_least_70": false,
+      "rest_occupancy_at_most_5": false,
+      "established_new_events_at_most_1_per_minute": false,
+      "timely_sustained_stops_at_least_80": false,
+      "wrong_direction_episode_fraction_not_increased": false
+    }
+  },
+  "scope": "personalized three-class cross-run continuous replay; final fixed40-update weights, no final tuning",
+  "event_count_note": "CNN counts average initialization seeds within person then sum people; exposures count each person once, never three times",
+  "delay_note": "pooled responder delays over episodes/model seeds are descriptive; misses reported separately; uncertainty unit is participant"
+}

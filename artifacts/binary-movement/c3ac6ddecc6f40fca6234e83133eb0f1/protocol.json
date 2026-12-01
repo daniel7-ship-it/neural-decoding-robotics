@@ -1,0 +1,24 @@
+{
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    101,
+    202
+  ],
+  "train": 4,
+  "validation": 8,
+  "evaluation": 12,
+  "updates": 40,
+  "architecture": "existing CNN with two outputs",
+  "loss": "class-balanced cross entropy",
+  "composition": "P(rest)=1-P(move); movement mass divided by frozen left/right probabilities",
+  "gate": "fixed original .5 gate; no threshold search",
+  "qualification": "movement>=.5,rest<=.05,events<=1,stop>=.8",
+  "scope": "previously inspected exploratory development only",
+  "source_sha256": "ccee4b1d226ddea3c08360c070386321b128c178fd1744f0cddf5e022111e7bc"
+}

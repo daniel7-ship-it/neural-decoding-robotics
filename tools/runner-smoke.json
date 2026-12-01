@@ -1,0 +1,1 @@
+{"jobs":[{"id":"runner-smoke","args":["-c","print('Local runner works; no training or AI calls')"]}]}

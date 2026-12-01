@@ -1,0 +1,48 @@
+{
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "tasks": {
+    "turn": [
+      4,
+      8,
+      12
+    ],
+    "forward_backward": [
+      6,
+      10,
+      14
+    ]
+  },
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "architecture": [
+    192,
+    32,
+    3
+  ],
+  "parameters": 6275,
+  "features": "64channels x Welch log power bands8-13,13-20,20-30Hz; causal2s electrode windows",
+  "normalization": "train-run features only",
+  "gate": 0.5,
+  "initial_training": 200,
+  "additional_updates": 100,
+  "batch": 128,
+  "lr": 0.001,
+  "arms": [
+    "supervised_extra",
+    "bandit_extra"
+  ],
+  "bandit": "REINFORCE actions sampled from model; reward correct+1, rest false movement-4, missed-1, wrong-2; KL .2 to initial model",
+  "selection": "fixed final updates, all seeds reported; no model selected on evaluation",
+  "acceptance": "both movement recalls>=.5; rest occupancy<=.05; timely movement>=.7; sustained stopping>=.8",
+  "scope": "Previously inspected development participants, not confirmatory; own model architecture, no external weights",
+  "sanity": "subject2 both tasks label-shuffled initial training seed901"
+}

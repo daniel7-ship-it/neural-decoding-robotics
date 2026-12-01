@@ -12,7 +12,7 @@ class Links(HTMLParser):
 class ReportTests(unittest.TestCase):
  def test_regeneration_preserves_models_and_has_valid_resources(self):
   model_files=list(FEATURE.glob('*.pt'))+list(FEATURE.glob('*.joblib'));before={p:hashlib.sha256(p.read_bytes()).hexdigest() for p in model_files}
-  result=subprocess.run([os.environ.get('COMSPEC','cmd.exe'),'/d','/c','Open-EEG-Research-Report.cmd','--no-open'],cwd=ROOT,capture_output=True,text=True,env={**os.environ,"NEURALDUCK_PYTHON":sys.executable})
+  result=subprocess.run([os.environ.get('COMSPEC','cmd.exe'),'/d','/c','Open-EEG-Research-Report.cmd','--no-open'],cwd=ROOT,capture_output=True,text=True)
   self.assertEqual(result.returncode,0,result.stderr)
   for p,key in before.items():self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),key)
   out=ROOT/'artifacts/consolidated-report';parser=Links();parser.feed((out/'report.html').read_text(encoding='utf-8'))

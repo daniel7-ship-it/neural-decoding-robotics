@@ -1,0 +1,47 @@
+{
+  "jobs": [
+    {
+      "id": "verify",
+      "args": [
+        "-m",
+        "neuralduck.binary_complete_verify",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1",
+        "--destination",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/verification/f3679ca1c1d04cf1b0f032e8ee871244",
+        "--direction-directory",
+        "artifacts/human-rest/6d35dacdca3644a19105a743298c63a1"
+      ],
+      "inputs": [
+        "src/neuralduck/binary*.py",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/*.pt",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/*.joblib",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/*.npz",
+        "artifacts/human-rest/6d35dacdca3644a19105a743298c63a1/*.pt"
+      ],
+      "outputs": [
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/verification/f3679ca1c1d04cf1b0f032e8ee871244/predictions.json",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/verification/f3679ca1c1d04cf1b0f032e8ee871244/corrected-results.json",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/verification/f3679ca1c1d04cf1b0f032e8ee871244/identities.json"
+      ]
+    },
+    {
+      "id": "report",
+      "args": [
+        "-m",
+        "neuralduck.binary_consolidate",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/verification/f3679ca1c1d04cf1b0f032e8ee871244"
+      ],
+      "inputs": [
+        "src/neuralduck/binary_consolidate.py",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/verification/f3679ca1c1d04cf1b0f032e8ee871244/corrected-results.json"
+      ],
+      "outputs": [
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/verification/f3679ca1c1d04cf1b0f032e8ee871244/paired.json",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/verification/f3679ca1c1d04cf1b0f032e8ee871244/paired.csv",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/verification/f3679ca1c1d04cf1b0f032e8ee871244/overall.json",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/verification/f3679ca1c1d04cf1b0f032e8ee871244/report.md",
+        "docs/binary-movement-report.md"
+      ]
+    }
+  ]
+}

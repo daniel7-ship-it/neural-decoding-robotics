@@ -1,0 +1,9 @@
+# Forward/backward continuation — 2026-11-08
+
+Open-Forward-Backward-Simulation.cmd launches native MuJoCo with a dedicated synthetic longitudinal control panel. Buttons stimulate the persistent toy circuit; electrode features enter a newly trained48->32->3 supervised network, then a two-decision gate and250ms command expiry. Forward maps to+0.3m/s. Backward predictions are visible but actuation is blocked: fixed-policy backward testing did not establish useful walking. Emergency stop latches zero applied velocity until another intention is selected. Human EEG is not connected.
+
+A locked three-seed contextual-bandit experiment ran100 supervised updates then60 head-only REINFORCE updates. Train201/validation202/evaluation203; long120s rest blocks; label-derived reward exists only in training. Actions do not affect recordings, so this is not sequential robot RL. Held-out raw balanced accuracy supervised99.865/99.473/99.877%, bandit99.890/99.485/99.877%. These tiny differences do not establish better gated command behavior. Supervised seed101 remains active; bandit is not enabled. Toy results do not establish human EEG performance.
+
+Report generation no longer rewrites checkpoints. Human replay holds its final sample for100ms instead of skipping it. Paired participant bootstrap analyses saved beside the bilateral artifacts.
+
+Outstanding acceptance work: artifact-bound identity/order/fs/units/preprocessing validation; full provenance saving lifecycle; gate-level bandit event/latency/stopping evaluation and traces; training-to-demo session matching; additional backward adapter investigation; recomputed human replay/shared engine; systematic stop/reset/model-switch tests and visual QA. No external blocker. These are incomplete; do not claim the original milestone complete.

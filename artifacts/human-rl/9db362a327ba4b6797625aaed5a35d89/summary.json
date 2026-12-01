@@ -1,0 +1,17 @@
+{
+  "frozen": {
+    "gated_balanced_accuracy": 0.4095956631353062,
+    "rest_occupancy": 0.10109105937456947,
+    "timely_movement": 0.4400000000000001,
+    "left_recall": 0.1263937282229965,
+    "right_recall": 0.20348432055749127
+  },
+  "rl": {
+    "gated_balanced_accuracy": 0.38750362973391395,
+    "rest_occupancy": 0.03159480185516828,
+    "timely_movement": 0.30666666666666664,
+    "left_recall": 0.06239837398373983,
+    "right_recall": 0.13170731707317074
+  },
+  "accepted": false
+}

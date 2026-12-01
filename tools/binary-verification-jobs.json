@@ -1,0 +1,39 @@
+{
+  "jobs": [
+    {
+      "id": "metrics-tests",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_binary_metrics.py"
+      ]
+    },
+    {
+      "id": "prediction-verification",
+      "args": [
+        "-m",
+        "neuralduck.binary_complete_verify",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1"
+      ]
+    },
+    {
+      "id": "paired-report",
+      "args": [
+        "-m",
+        "neuralduck.binary_paired",
+        "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1"
+      ]
+    }
+  ],
+  "dependency_globs": [
+    "src/neuralduck/*.py",
+    "tests/test_binary_metrics.py",
+    "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/*.pt",
+    "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/*.joblib",
+    "artifacts/binary-movement/c3ac6ddecc6f40fca6234e83133eb0f1/*.npz"
+  ]
+}

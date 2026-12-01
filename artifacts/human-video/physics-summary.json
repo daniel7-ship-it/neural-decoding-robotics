@@ -1,0 +1,50 @@
+[
+  {
+    "task": "turn",
+    "label": 0,
+    "decisions": 595,
+    "correct_commands": 506,
+    "movement_commands": 89,
+    "max_abs_velocity": 2.56780279805043
+  },
+  {
+    "task": "turn",
+    "label": 1,
+    "decisions": 328,
+    "correct_commands": 106,
+    "movement_commands": 117,
+    "max_abs_velocity": 2.4046446316587864
+  },
+  {
+    "task": "turn",
+    "label": 2,
+    "decisions": 287,
+    "correct_commands": 87,
+    "movement_commands": 108,
+    "max_abs_velocity": 2.633679608783732
+  },
+  {
+    "task": "forward_backward",
+    "label": 0,
+    "decisions": 595,
+    "correct_commands": 484,
+    "movement_commands": 111,
+    "max_abs_velocity": 0.20733243227005005
+  },
+  {
+    "task": "forward_backward",
+    "label": 1,
+    "decisions": 328,
+    "correct_commands": 42,
+    "movement_commands": 73,
+    "max_abs_velocity": 0.1872423142194748
+  },
+  {
+    "task": "forward_backward",
+    "label": 2,
+    "decisions": 287,
+    "correct_commands": 108,
+    "movement_commands": 108,
+    "max_abs_velocity": 0.13966457545757294
+  }
+]

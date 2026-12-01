@@ -88,6 +88,8 @@ class MicroduckPolicy:
         self.reset()
 
     def reset(self):
+        self.last_action[:] = 0.
+        self.command[:] = 0.
         adr = int(self.model.jnt_qposadr[self.free])
         self.data.qpos[adr:adr+7] = [0, 0, 0.125, 1, 0, 0, 0]
         for i, idx in enumerate(self.qpos):
@@ -114,13 +116,20 @@ class MicroduckPolicy:
         return np.concatenate((ang, gravity, qpos - self.default, qvel,
                                self.last_action, self.command)).astype(np.float32)
 
-    def step(self, command):
+    def step(self, command, *, neck_offset=0.):
         obs = self.observation(command)
         action = self.session.run([self.output], {self.input: obs.reshape(1, -1)})[0].squeeze(0).astype(np.float32)
         if action.shape != (14,) or not np.isfinite(action).all():
             raise RuntimeError(f"Invalid policy action shape/values: {action.shape}")
         self.last_action[:] = action
         self.bam.q_target[:] = self.default + action
+        if neck_offset:
+            for joint_name, scale in (("neck_pitch", 1.), ("head_pitch", -.65)):
+                joint = self.model.joint(joint_name).id
+                index = self.qpos.index(int(self.model.jnt_qposadr[joint]))
+                low, high = self.model.jnt_range[joint]
+                target = self.bam.q_target[index] + scale * neck_offset
+                self.bam.q_target[index] = np.clip(target, low, high)
         for _ in range(4):
             self.bam.update()
             mujoco.mj_step(self.model, self.data)

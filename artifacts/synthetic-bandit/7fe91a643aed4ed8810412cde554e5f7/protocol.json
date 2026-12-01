@@ -1,0 +1,19 @@
+{
+  "train_session": 201,
+  "validation_session": 202,
+  "evaluation_session": 203,
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "supervised_steps": 100,
+  "bandit_steps": 60,
+  "lr": 0.001,
+  "bandit_lr": 0.0001,
+  "method": "contextual bandit REINFORCE, action does not influence electrode observations",
+  "reward": "correct+1; wrong rest movement-5; wrong direction-2; missed movement-1; simulated training labels unavailable with unlabeled real band",
+  "acceptance": "validation each movement recall>=.7, rest movement<=.01, BA no lower than frozen; no evaluation tuning",
+  "feature_extractor": "48->32 frozen during bandit",
+  "scope": "fixed toy anatomy/session electrode variation; not human EEG"
+}

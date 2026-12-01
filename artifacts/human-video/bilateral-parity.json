@@ -1,0 +1,7 @@
+{
+  "checkpoint": "artifacts\\bilateral\\ebe9045550d04ec588f6b0594be38166\\2-full-cnn-101.joblib",
+  "recording": "data\\physionet\\MNE-eegbci-data\\files\\eegmmidb\\1.0.0\\S002\\S002R14.edf",
+  "decisions": 1210,
+  "max_probability_error": 1.4901161193847656e-07,
+  "commands_match": true
+}
